@@ -1,0 +1,39 @@
+# Meetups are edited on the admin page (admin/), which saves them in the SANAD database.
+# Every 30 minutes (and on demand via "Run workflow") this copies them into the site's data files
+# (upcoming, past, and each university's defaults) and commits only if something changed.
+# The meetups Apps Script reads the same files. Uses only the public read access (no secret needed).
+name: Publish meetups from the admin page
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: meetups
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write the meetup files from the database
+        run: python3 scripts/export_meetups.py --out data
+      - name: Commit changes and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -N data/meetups.json data/meetups-past.json data/meetup-defaults.json 2>/dev/null || true
+          if git diff --quiet -- data/meetups.json data/meetups-past.json data/meetup-defaults.json; then echo "Nothing changed"; exit 0; fi
+          git config user.name "sanad-meetups-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/meetups.json data/meetups-past.json data/meetup-defaults.json
+          git commit -m "Meetups updated from the admin page"
+          git push
+          # pushes made with the workflow token don't trigger a Pages build by themselves
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

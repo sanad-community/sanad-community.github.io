@@ -1,0 +1,1026 @@
+{
+  "preview": true,
+  "action": "",
+  "google": "",
+  "pageHistory": "0",
+  "kicker": {
+    "ar": "انضموا إلينا",
+    "en": "Join us",
+    "he": "הצטרפו אלינו"
+  },
+  "title": {
+    "ar": "انضموا إلى مجتمع سند",
+    "en": "Join the SANAD community",
+    "he": "הצטרפו לקהילת סנד"
+  },
+  "intro": {
+    "ar": "املأوا النموذج وسنضيفكم إلى مجتمع سند على واتساب. يمكنكم أيضًا إنشاء ملف في دليل أعضاء سند.",
+    "en": "Fill in the form and we'll add you to the SANAD WhatsApp community. You can also create a profile in the SANAD members directory.",
+    "he": "מלאו את הטופס ונוסיף אתכם לקהילת סנד בוואטסאפ. אפשר גם ליצור פרופיל במדריך החברים של סנד."
+  },
+  "done": {
+    "ar": "وصلنا طلبكم. سنضيفكم إلى مجتمع سند على واتساب قريبًا.",
+    "en": "We've received your request and will add you to the SANAD WhatsApp community soon.",
+    "he": "קיבלנו את הבקשה שלכם. נוסיף אתכם לקהילת סנד בוואטסאפ בקרוב."
+  },
+  "groups": [
+    {
+      "id": "personal",
+      "title": {
+        "ar": "معلومات شخصية",
+        "en": "Personal details",
+        "he": "פרטים אישיים"
+      },
+      "fields": [
+        {
+          "id": "first_ar",
+          "label": "الاسم الشخصي بالعربية",
+          "en": "First name (in Arabic)",
+          "he": "שם פרטי (בערבית)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "last_ar",
+          "label": "اسم العائلة بالعربية",
+          "en": "Family name (in Arabic)",
+          "he": "שם משפחה (בערבית)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "first_en",
+          "label": "الاسم الشخصي بالإنجليزية",
+          "en": "First name (in English)",
+          "he": "שם פרטי (באנגלית)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "last_en",
+          "label": "اسم العائلة بالإنجليزية",
+          "en": "Family name (in English)",
+          "he": "שם משפחה (באנגלית)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "first_he",
+          "label": "الاسم الشخصي بالعبرية",
+          "en": "First name (in Hebrew)",
+          "he": "שם פרטי (בעברית)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "last_he",
+          "label": "اسم العائلة بالعبرية",
+          "en": "Family name (in Hebrew)",
+          "he": "שם משפחה (בעברית)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "gender",
+          "label": "الجنس",
+          "en": "Gender",
+          "he": "מגדר",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "أنثى",
+              "en": "Female",
+              "he": "אישה"
+            },
+            {
+              "value": "ذكر",
+              "en": "Male",
+              "he": "גבר"
+            },
+            {
+              "value": "أفضّل عدم الإجابة",
+              "en": "Prefer not to say",
+              "he": "מעדיף/ה לא לענות"
+            }
+          ]
+        },
+        {
+          "id": "hometown",
+          "label": "البلدة الأصلية",
+          "en": "Hometown",
+          "he": "יישוב מוצא",
+          "type": "town",
+          "required": true
+        },
+        {
+          "id": "residence",
+          "label": "بلدة السكن الحالية",
+          "en": "Town you live in now",
+          "he": "יישוב המגורים הנוכחי",
+          "type": "town",
+          "required": true
+        },
+        {
+          "id": "birth_date",
+          "label": "تاريخ الولادة",
+          "en": "Date of birth",
+          "he": "תאריך לידה",
+          "type": "date",
+          "required": true
+        },
+        {
+          "id": "email",
+          "label": "البريد الإلكتروني الشخصي",
+          "en": "Personal email",
+          "he": "מייל אישי",
+          "type": "email",
+          "required": true,
+          "hint": {
+            "ar": "ستستخدمونه للدخول إلى موقع سند",
+            "en": "You'll use it to sign in to the SANAD site",
+            "he": "תשתמשו בו כדי להתחבר לאתר סנד"
+          }
+        },
+        {
+          "id": "phone",
+          "label": "رقم الهاتف",
+          "en": "Phone number",
+          "he": "מספר טלפון",
+          "type": "tel",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": {
+        "ar": "روابطك",
+        "en": "Your links",
+        "he": "הקישורים שלך"
+      },
+      "fields": [
+        {
+          "id": "linkedin",
+          "label": "رابط لينكدإن",
+          "en": "LinkedIn link",
+          "he": "קישור ללינקדאין",
+          "type": "url",
+          "required": false
+        },
+        {
+          "id": "website",
+          "label": "موقع شخصي",
+          "en": "Personal website",
+          "he": "אתר אישי",
+          "type": "url",
+          "required": false
+        },
+        {
+          "id": "scholar",
+          "label": "رابط Google Scholar",
+          "en": "Google Scholar link",
+          "he": "קישור ל־Google Scholar",
+          "type": "url",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "title": {
+        "ar": "الوضع الحالي والمؤسسة",
+        "en": "Current status and institution",
+        "he": "מצב נוכחי ומוסד"
+      },
+      "fields": [
+        {
+          "id": "status",
+          "label": "ما وضعك الحالي؟",
+          "en": "What is your current situation?",
+          "he": "מה המצב הנוכחי שלך?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "طالب/ة",
+              "en": "Student",
+              "he": "סטודנט/ית",
+              "goTo": "study"
+            },
+            {
+              "value": "باحث/ة في الأكاديميا",
+              "en": "Researcher in academia",
+              "he": "חוקר/ת באקדמיה",
+              "goTo": "research"
+            },
+            {
+              "value": "أعمل خارج الأكاديميا",
+              "en": "Working outside academia",
+              "he": "עובד/ת מחוץ לאקדמיה",
+              "goTo": "industry"
+            }
+          ]
+        },
+        {
+          "id": "email_uni",
+          "label": "البريد الإلكتروني الجامعي",
+          "en": "University email",
+          "he": "מייל אוניברסיטאי",
+          "type": "email",
+          "required": true,
+          "showIf": {
+            "id": "status",
+            "value": [
+              "طالب/ة",
+              "باحث/ة في الأكاديميا"
+            ]
+          }
+        },
+        {
+          "id": "institution",
+          "label": "المؤسسة الأكاديمية الحالية أو الأخيرة",
+          "en": "Current or most recent institution",
+          "he": "המוסד האקדמי הנוכחי או האחרון",
+          "type": "select",
+          "required": true,
+          "options": [
+            {
+              "value": "جامعة بار إيلان",
+              "en": "Bar-Ilan University",
+              "he": "אוניברסיטת בר־אילן",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "جامعة بن غوريون",
+              "en": "Ben-Gurion University",
+              "he": "אוניברסיטת בן־גוריון",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "معهد التخنيون",
+              "en": "Technion – Israel Institute of Technology",
+              "he": "הטכניון – מכון טכנולוגי לישראל",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "جامعة تل أبيب",
+              "en": "Tel Aviv University",
+              "he": "אוניברסיטת תל אביב",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "جامعة تل حاي",
+              "en": "Tel-Hai University",
+              "he": "אוניברסיטת תל־חי",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "جامعة حيفا",
+              "en": "University of Haifa",
+              "he": "אוניברסיטת חיפה",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "الجامعة العبرية في القدس",
+              "en": "Hebrew University of Jerusalem",
+              "he": "האוניברסיטה העברית בירושלים",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "الجامعة المفتوحة",
+              "en": "Open University",
+              "he": "האוניברסיטה הפתוחה",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "معهد وايزمان للعلوم",
+              "en": "Weizmann Institute of Science",
+              "he": "מכון ויצמן למדע",
+              "group": {
+                "ar": "الجامعات والمعاهد",
+                "en": "Universities & institutes",
+                "he": "אוניברסיטאות ומכונים"
+              }
+            },
+            {
+              "value": "كلية أورط براودة للهندسة",
+              "en": "ORT Braude College of Engineering",
+              "he": "המכללה האקדמית להנדסה אורט בראודה",
+              "group": {
+                "ar": "الكليات",
+                "en": "Colleges",
+                "he": "מכללות"
+              }
+            },
+            {
+              "value": "مؤسسة خارج البلاد",
+              "en": "An institution abroad",
+              "he": "מוסד בחו״ל",
+              "group": {
+                "ar": "غير ذلك",
+                "en": "Something else",
+                "he": "משהו אחר"
+              }
+            },
+            {
+              "value": "آخر",
+              "en": "Other",
+              "he": "אחר",
+              "group": {
+                "ar": "غير ذلك",
+                "en": "Something else",
+                "he": "משהו אחר"
+              }
+            }
+          ]
+        },
+        {
+          "id": "campus",
+          "label": "الحرم الجامعي",
+          "en": "Campus",
+          "he": "קמפוס",
+          "type": "radio",
+          "required": true,
+          "showIf": {
+            "id": "institution",
+            "value": "الجامعة العبرية في القدس"
+          },
+          "options": [
+            {
+              "value": "جبل المشارف",
+              "en": "Mount Scopus",
+              "he": "הר הצופים"
+            },
+            {
+              "value": "جفعات رام",
+              "en": "Edmond J. Safra (Givat Ram)",
+              "he": "אדמונד י. ספרא (גבעת רם)"
+            },
+            {
+              "value": "عين كارم",
+              "en": "Ein Kerem",
+              "he": "עין כרם"
+            },
+            {
+              "value": "رحوفوت",
+              "en": "Rehovot",
+              "he": "רחובות"
+            }
+          ]
+        },
+        {
+          "id": "institution_name",
+          "label": "اسم المؤسسة",
+          "en": "Name of the institution",
+          "he": "שם המוסד",
+          "type": "text",
+          "required": true,
+          "showIf": {
+            "id": "institution",
+            "value": [
+              "مؤسسة خارج البلاد",
+              "آخر"
+            ]
+          }
+        },
+        {
+          "id": "field",
+          "label": "مجال التخصص",
+          "en": "Field",
+          "he": "תחום",
+          "type": "search",
+          "required": true,
+          "list": "fields"
+        },
+        {
+          "id": "specialization",
+          "label": "التخصص بالتحديد",
+          "en": "Specialization",
+          "he": "התמחות",
+          "type": "search",
+          "required": true,
+          "list": "specializations",
+          "near": "field"
+        },
+        {
+          "id": "interests",
+          "label": "الاهتمامات البحثية",
+          "en": "Research interests",
+          "he": "תחומי עניין מחקריים",
+          "type": "keywords",
+          "required": false,
+          "wide": true,
+          "hint": {
+            "ar": "كلمات مفتاحية بالإنجليزية، مثل Google Scholar (حتى 5). اختاروا من القائمة أو اكتبوا جديدة واضغطوا Enter.",
+            "en": "Keywords in English, like on Google Scholar (up to 5). Pick from the list or type a new one and press Enter.",
+            "he": "מילות מפתח באנגלית, כמו ב־Google Scholar (עד 5). בחרו מהרשימה או כתבו חדשה ולחצו Enter."
+          },
+          "english": true,
+          "max": 5
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "title": {
+        "ar": "دراستك الحالية",
+        "en": "Your current studies",
+        "he": "הלימודים הנוכחיים שלך"
+      },
+      "fields": [
+        {
+          "id": "degree",
+          "label": "اللقب الذي تدرسه/ينه حاليًا",
+          "en": "Degree you're currently studying",
+          "he": "התואר שבו את/ה לומד/ת כעת",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "بكالوريوس",
+              "en": "Bachelor's",
+              "he": "תואר ראשון",
+              "goTo": "plans"
+            },
+            {
+              "value": "ماجستير",
+              "en": "Master's",
+              "he": "תואר שני",
+              "goTo": "directory"
+            },
+            {
+              "value": "دكتوراه",
+              "en": "PhD",
+              "he": "דוקטורט",
+              "goTo": "directory"
+            }
+          ]
+        },
+        {
+          "id": "degree_year",
+          "label": "السنة في اللقب",
+          "en": "Year in the degree",
+          "he": "שנה בתואר",
+          "type": "select",
+          "required": true,
+          "options": [
+            {
+              "value": "الأولى",
+              "en": "First",
+              "he": "ראשונה"
+            },
+            {
+              "value": "الثانية",
+              "en": "Second",
+              "he": "שנייה"
+            },
+            {
+              "value": "الثالثة",
+              "en": "Third",
+              "he": "שלישית"
+            },
+            {
+              "value": "الرابعة",
+              "en": "Fourth",
+              "he": "רביעית"
+            },
+            {
+              "value": "الخامسة فما فوق",
+              "en": "Fifth or later",
+              "he": "חמישית ומעלה"
+            }
+          ]
+        },
+        {
+          "id": "last_year",
+          "label": "هل هذه سنتك الأخيرة في اللقب؟",
+          "en": "Is this your last year in the degree?",
+          "he": "זו השנה האחרונה שלך בתואר?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plans",
+      "title": {
+        "ar": "خططك",
+        "en": "Your plans",
+        "he": "התוכניות שלך"
+      },
+      "next": "directory",
+      "fields": [
+        {
+          "id": "grad_plans",
+          "label": "هل تخطط/ين للدراسات العليا؟",
+          "en": "Are you planning graduate studies?",
+          "he": "את/ה מתכנן/ת לימודים לתארים מתקדמים?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "ربما",
+              "en": "Maybe",
+              "he": "אולי"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            }
+          ]
+        },
+        {
+          "id": "grad_field",
+          "label": "في أي مجال؟",
+          "en": "In which field?",
+          "he": "באיזה תחום?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": {
+        "ar": "عملك البحثي",
+        "en": "Your research role",
+        "he": "התפקיד המחקרי שלך"
+      },
+      "fields": [
+        {
+          "id": "top_degree",
+          "label": "أعلى لقب أنهيته",
+          "en": "Highest degree completed",
+          "he": "התואר הגבוה ביותר שסיימת",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "بكالوريوس",
+              "en": "Bachelor's",
+              "he": "תואר ראשון"
+            },
+            {
+              "value": "ماجستير",
+              "en": "Master's",
+              "he": "תואר שני"
+            },
+            {
+              "value": "دكتوراه",
+              "en": "PhD",
+              "he": "דוקטורט"
+            }
+          ]
+        },
+        {
+          "id": "grad_year",
+          "label": "سنة التخرّج من هذا اللقب",
+          "en": "Year you completed it",
+          "he": "שנת סיום התואר",
+          "type": "year",
+          "required": false
+        },
+        {
+          "id": "position",
+          "label": "المنصب الحالي",
+          "en": "Current position",
+          "he": "התפקיד הנוכחי",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "باحث/ة ما بعد الدكتوراه في البلاد",
+              "en": "Postdoc in Israel",
+              "he": "פוסט־דוקטורנט/ית בארץ",
+              "goTo": "directory"
+            },
+            {
+              "value": "باحث/ة ما بعد الدكتوراه خارج البلاد",
+              "en": "Postdoc abroad",
+              "he": "פוסט־דוקטורנט/ית בחו״ל",
+              "goTo": "abroad"
+            },
+            {
+              "value": "عضو/ة هيئة تدريسية",
+              "en": "Faculty member",
+              "he": "חבר/ת סגל אקדמי",
+              "goTo": "faculty"
+            },
+            {
+              "value": "باحث/ة أو مساعد/ة بحث في مختبر",
+              "en": "Researcher or research assistant in a lab",
+              "he": "חוקר/ת או עוזר/ת מחקר במעבדה",
+              "goTo": "directory"
+            },
+            {
+              "value": "آخر",
+              "en": "Other",
+              "he": "אחר",
+              "goTo": "directory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abroad",
+      "title": {
+        "ar": "خارج البلاد",
+        "en": "Abroad",
+        "he": "בחו״ל"
+      },
+      "next": "directory",
+      "fields": [
+        {
+          "id": "country",
+          "label": "الدولة",
+          "en": "Country",
+          "he": "מדינה",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "city",
+          "label": "المدينة",
+          "en": "City",
+          "he": "עיר",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "faculty",
+      "title": {
+        "ar": "هيئة تدريسية",
+        "en": "Faculty",
+        "he": "סגל אקדמי"
+      },
+      "next": "directory",
+      "fields": [
+        {
+          "id": "rank",
+          "label": "المنصب الأكاديمي",
+          "en": "Academic rank",
+          "he": "דרגה אקדמית",
+          "type": "select",
+          "required": false,
+          "options": [
+            {
+              "value": "محاضر/ة",
+              "en": "Lecturer",
+              "he": "מרצה"
+            },
+            {
+              "value": "محاضر/ة كبير/ة",
+              "en": "Senior lecturer",
+              "he": "מרצה בכיר/ה"
+            },
+            {
+              "value": "أستاذ/ة مشارك/ة",
+              "en": "Associate professor",
+              "he": "פרופסור/ית חבר/ה"
+            },
+            {
+              "value": "أستاذ/ة",
+              "en": "Professor",
+              "he": "פרופסור/ית"
+            },
+            {
+              "value": "آخر",
+              "en": "Other",
+              "he": "אחר"
+            }
+          ]
+        },
+        {
+          "id": "faculty_help",
+          "label": "مستعد/ة لـ",
+          "en": "I'd be happy to",
+          "he": "אשמח",
+          "type": "checkbox",
+          "required": false,
+          "options": [
+            {
+              "value": "إلقاء محاضرة لأعضاء سند",
+              "en": "Give a talk to SANAD members",
+              "he": "להרצות לחברי סנד"
+            },
+            {
+              "value": "المشاركة في لجنة استشارية",
+              "en": "Join an advisory board",
+              "he": "להשתתף בוועדה מייעצת"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": {
+        "ar": "خارج الأكاديميا",
+        "en": "Outside academia",
+        "he": "מחוץ לאקדמיה"
+      },
+      "next": "directory",
+      "fields": [
+        {
+          "id": "top_degree_ind",
+          "label": "أعلى لقب أنهيته",
+          "en": "Highest degree completed",
+          "he": "התואר הגבוה ביותר שסיימת",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "بكالوريوس",
+              "en": "Bachelor's",
+              "he": "תואר ראשון"
+            },
+            {
+              "value": "ماجستير",
+              "en": "Master's",
+              "he": "תואר שני"
+            },
+            {
+              "value": "دكتوراه",
+              "en": "PhD",
+              "he": "דוקטורט"
+            }
+          ]
+        },
+        {
+          "id": "grad_year_ind",
+          "label": "سنة التخرّج",
+          "en": "Graduation year",
+          "he": "שנת סיום",
+          "type": "year",
+          "required": false
+        },
+        {
+          "id": "company",
+          "label": "الشركة أو المجال",
+          "en": "Company or sector",
+          "he": "חברה או תחום",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "job_title",
+          "label": "المسمّى الوظيفي",
+          "en": "Job title",
+          "he": "תפקיד",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "directory",
+      "title": {
+        "ar": "دليل الأعضاء",
+        "en": "Members directory",
+        "he": "מדריך החברים"
+      },
+      "fields": [
+        {
+          "id": "want_profile",
+          "label": "هل تودّ/ين أن يكون لك ملف عام في دليل أعضاء سند؟",
+          "en": "Would you like a public profile in the SANAD members directory?",
+          "he": "תרצו פרופיל ציבורי במדריך החברים של סנד?",
+          "type": "radio",
+          "required": true,
+          "hint": {
+            "ar": "يظهر ملفك للجميع في دليل الأعضاء على موقع سند. بعد الانضمام يمكنك إكماله في صفحة «ملفي» (الألقاب، المرشدين، والخبرة البحثية)، وإخفاؤه أو تعديله في أي وقت.",
+            "en": "Your profile is shown to everyone in the members directory on the SANAD site. After joining you can complete it on «My profile» (degrees, supervisors and research experience), and hide or edit it any time.",
+            "he": "הפרופיל שלך יוצג לכולם במדריך החברים באתר סנד. אחרי ההצטרפות אפשר להשלים אותו בעמוד «הפרופיל שלי» (תארים, מנחים וניסיון מחקרי), ולהסתיר או לערוך אותו בכל עת."
+          },
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן",
+              "goTo": "profile"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא",
+              "goTo": "final"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "profile",
+      "title": {
+        "ar": "تفاصيل الملف",
+        "en": "Profile details",
+        "he": "פרטי הפרופיל"
+      },
+      "next": "final",
+      "fields": [
+        {
+          "id": "bio",
+          "label": "نبذة قصيرة عنك",
+          "en": "A short bio",
+          "he": "כמה מילים עליך",
+          "type": "textarea",
+          "required": false,
+          "hint": {
+            "ar": "بالإنجليزية، حتى 600 حرف",
+            "en": "In English, up to 600 characters",
+            "he": "באנגלית, עד 600 תווים"
+          },
+          "english": true,
+          "maxLength": 600
+        },
+        {
+          "id": "show_links",
+          "label": "هل تودّ/ين إظهار روابطك في ملفك؟",
+          "en": "Show your links on your profile?",
+          "he": "להציג את הקישורים שלך בפרופיל?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            }
+          ],
+          "needs": {
+            "value": "نعم",
+            "ids": [
+              "linkedin",
+              "website",
+              "scholar"
+            ],
+            "error": {
+              "ar": "لم تُضف/ي أي رابط بعد. اكتب/ي رابطًا واحدًا على الأقل في قسم «روابطك» أعلاه، أو اختر/ي «لا».",
+              "en": "You haven't added any link yet. Add at least one in «Your links» above, or choose «No».",
+              "he": "עוד לא הוספת אף קישור. הוסיפו לפחות קישור אחד בחלק «הקישורים שלך» למעלה, או בחרו «לא»."
+            }
+          }
+        },
+        {
+          "id": "consent_profile",
+          "label": "الموافقة على الملف",
+          "en": "Profile consent",
+          "he": "הסכמה לפרופיל",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            {
+              "value": "أوافق على نشر المعلومات المشار إليها في ملفي في دليل أعضاء سند على الموقع",
+              "en": "I agree to publish my profile information in the SANAD members directory on the site",
+              "he": "אני מסכים/ה לפרסם את פרטי הפרופיל שלי במדריך החברים באתר סנד"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "title": {
+        "ar": "قبل الإرسال",
+        "en": "Before you submit",
+        "he": "לפני השליחה"
+      },
+      "fields": [
+        {
+          "id": "heard",
+          "label": "كيف سمعت عن سند؟",
+          "en": "How did you hear about SANAD?",
+          "he": "איך שמעת על סנד?",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            {
+              "value": "إنستغرام",
+              "en": "Instagram",
+              "he": "אינסטגרם"
+            },
+            {
+              "value": "لينكدإن",
+              "en": "LinkedIn",
+              "he": "לינקדאין"
+            },
+            {
+              "value": "فيسبوك",
+              "en": "Facebook",
+              "he": "פייסבוק"
+            },
+            {
+              "value": "مجموعة واتساب",
+              "en": "A WhatsApp group",
+              "he": "קבוצת וואטסאפ"
+            },
+            {
+              "value": "صديق/ة أو زميل/ة",
+              "en": "A friend or colleague",
+              "he": "חבר/ה או עמית/ה"
+            },
+            {
+              "value": "فعالية أو لقاء لسند",
+              "en": "A SANAD event or meetup",
+              "he": "אירוע או מפגש של סנד"
+            },
+            {
+              "value": "مشرف/ة أو محاضر/ة",
+              "en": "A supervisor or lecturer",
+              "he": "מנחה או מרצה"
+            },
+            {
+              "value": "إعلان أو رسالة من الجامعة",
+              "en": "An announcement or message from the university",
+              "he": "הודעה או פרסום מהאוניברסיטה"
+            },
+            {
+              "value": "موقع سند",
+              "en": "The SANAD website",
+              "he": "אתר סנד"
+            },
+            {
+              "value": "آخر",
+              "en": "Other",
+              "he": "אחר"
+            }
+          ]
+        },
+        {
+          "id": "consent",
+          "label": "الخصوصية",
+          "en": "Privacy",
+          "he": "פרטיות",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            {
+              "value": "قرأت سياسة الخصوصية وأوافق عليها، وعلى أن يتواصل معي سند عبر واتساب والبريد الإلكتروني ويضيفني إلى مجموعة واتساب سند.",
+              "en": "I have read the privacy policy and agree to it, and to SANAD contacting me by WhatsApp and email and adding me to the SANAD WhatsApp group.",
+              "he": "קראתי את מדיניות הפרטיות ואני מסכים/ה לה, וכן לכך שסנד תיצור איתי קשר בוואטסאפ ובמייל ותצרף אותי לקבוצת הוואטסאפ של סנד."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

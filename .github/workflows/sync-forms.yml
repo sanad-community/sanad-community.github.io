@@ -1,0 +1,33 @@
+# Daily (and on demand via "Run workflow"): keeps the site's own form pages in step with the Google Forms
+# (reads the live questions) and commits any changes. Meetups come from the admin page (export-meetups.yml).
+name: Sync forms
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # every day, 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the Google Forms
+        run: python3 scripts/sync_forms.py
+      - name: Commit changes and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -N data/forms 2>/dev/null || true
+          if git diff --quiet -- data/forms; then echo "Nothing changed"; exit 0; fi
+          git config user.name "sanad-forms-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/forms
+          git commit -m "Daily: sync forms"
+          git push
+          # pushes made with the workflow token don't trigger a Pages build by themselves
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
