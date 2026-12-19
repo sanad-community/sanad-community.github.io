@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Example profile photo (illustration)">
+  <!-- illustration for the join form's example profile (a made-up person) -->
+  <defs><clipPath id="c"><circle cx="120" cy="120" r="120"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="240" height="240" fill="#dfe6d2"/>
+    <circle cx="190" cy="52" r="70" fill="#cfd9bd"/>
+    <path d="M36 240c4-52 38-80 84-80s80 28 84 80z" fill="#5b6b45"/>
+    <path d="M98 150h44v22c0 12-10 20-22 20s-22-8-22-20z" fill="#c99872"/>
+    <path d="M120 186c-9 0-17-5-21-12l-7 6c7 10 17 16 28 16s21-6 28-16l-7-6c-4 7-12 12-21 12z" fill="#eef1e6"/>
+    <path d="M64 112c0-40 25-66 56-66s56 26 56 66c0 26-6 48-14 62-6-26-12-44-12-64H90c0 20-6 38-12 64-8-14-14-36-14-62z" fill="#3a2a22"/>
+    <ellipse cx="120" cy="112" rx="34" ry="42" fill="#d8a982"/>
+    <path d="M84 104c4-30 20-44 38-44 20 0 34 14 36 40-14-4-28-14-36-26-8 14-22 24-38 30z" fill="#3a2a22"/>
+    <ellipse cx="106" cy="114" rx="3.6" ry="4.2" fill="#2b211c"/>
+    <ellipse cx="134" cy="114" rx="3.6" ry="4.2" fill="#2b211c"/>
+    <path d="M99 104c4-3 10-3 14 0M127 104c4-3 10-3 14 0" stroke="#3a2a22" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M120 118c-2 6-3 10 1 12" stroke="#b5866a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M109 136c6 6 16 6 22 0" stroke="#8c4f3f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="98" cy="128" r="6" fill="#e59a86" opacity=".35"/><circle cx="142" cy="128" r="6" fill="#e59a86" opacity=".35"/>
+  </g>
+</svg>

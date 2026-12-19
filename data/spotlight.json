@@ -1,0 +1,91 @@
+{
+  "videos": [
+    {
+      "video": "https://www.instagram.com/reel/DRVJXmICAzO/",
+      "name": {
+        "ar": "فادي خطيب",
+        "en": "Fadi Khatib",
+        "he": "פאדי ח'טיב"
+      },
+      "field": {
+        "ar": "الرؤية الحاسوبية",
+        "en": "Computer vision",
+        "he": "ראייה ממוחשבת"
+      },
+      "affiliation": {
+        "ar": "معهد وايزمان للعلوم",
+        "en": "Weizmann Institute of Science",
+        "he": "מכון ויצמן למדע"
+      },
+      "stage": {
+        "ar": "طالب دكتوراه",
+        "en": "PhD student",
+        "he": "דוקטורנט"
+      },
+      "title": {
+        "ar": "كيف تتعلّم الحواسيب فهم الصور وبناء المشاهد من حولها؟",
+        "en": "How do computers learn to understand images and build the scenes around them?",
+        "he": "איך מחשבים לומדים להבין תמונות ולבנות את הסצנות סביבם?"
+      },
+      "date": "2025-11-21"
+    },
+    {
+      "video": "https://www.instagram.com/reel/DSfdAnjiEts/",
+      "name": {
+        "ar": "دنيا إدلبي",
+        "en": "Dunya Idlbi",
+        "he": "דוניא אדלבי"
+      },
+      "field": {
+        "ar": "علم الوراثة",
+        "en": "Genetics",
+        "he": "גנטיקה"
+      },
+      "affiliation": {
+        "ar": "معهد وايزمان للعلوم",
+        "en": "Weizmann Institute of Science",
+        "he": "מכון ויצמן למדע"
+      },
+      "stage": {
+        "ar": "طالبة دكتوراه",
+        "en": "PhD student",
+        "he": "דוקטורנטית"
+      },
+      "title": {
+        "ar": "الخميرة: مفتاح لفهم جيناتنا",
+        "en": "Yeast: a key to understanding our genes",
+        "he": "שמרים: מפתח להבנת הגנים שלנו"
+      },
+      "date": "2025-12-20"
+    },
+    {
+      "video": "https://www.instagram.com/reel/DTntoTmiOKV/",
+      "name": {
+        "ar": "د. لورا فهدان",
+        "en": "Dr. Laura Fahdan",
+        "he": "ד\"ר לורה פהדאן"
+      },
+      "field": {
+        "ar": "علوم الأعصاب",
+        "en": "Neuroscience",
+        "he": "מדעי המוח"
+      },
+      "affiliation": {
+        "ar": "معهد وايزمان للعلوم",
+        "en": "Weizmann Institute of Science",
+        "he": "מכון ויצמן למדע"
+      },
+      "stage": {
+        "ar": "باحثة ما بعد الدكتوراه",
+        "en": "Postdoctoral researcher",
+        "he": "חוקרת בתר־דוקטורט"
+      },
+      "title": {
+        "ar": "كيف تنمو «أسلاك» الدماغ؟ وهل يمكن أن تُصلح نفسها؟",
+        "en": "How do the brain's \"wires\" grow, and can they repair themselves?",
+        "he": "איך גדלים ה\"חוטים\" של המוח, והאם הם יכולים לתקן את עצמם?"
+      },
+      "date": "2026-01-17"
+    }
+  ]
+}

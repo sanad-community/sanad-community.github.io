@@ -1,0 +1,167 @@
+{
+  "memberCount": "+240",
+  "audience": [
+    {
+      "ar": "المهتمّون بالألقاب المتقدّمة",
+      "en": "Interested in graduate degrees",
+      "he": "מי שמתעניינים בתארים מתקדמים"
+    },
+    {
+      "ar": "طلاب الماجستير",
+      "en": "Master's students",
+      "he": "סטודנטים לתואר שני"
+    },
+    {
+      "ar": "طلاب الدكتوراه",
+      "en": "PhD students",
+      "he": "דוקטורנטים"
+    },
+    {
+      "ar": "باحثو ما بعد الدكتوراه",
+      "en": "Postdocs",
+      "he": "פוסט־דוקטורנטים"
+    },
+    {
+      "ar": "باحثون في الأكاديميا والصناعة",
+      "en": "Researchers in academia and industry",
+      "he": "חוקרים באקדמיה ובתעשייה"
+    }
+  ],
+  "audienceFields": [
+    {
+      "ar": "علوم الأحياء",
+      "en": "Life sciences",
+      "he": "מדעי החיים",
+      "icon": "life"
+    },
+    {
+      "ar": "الطب",
+      "en": "Medicine",
+      "he": "רפואה",
+      "icon": "medicine"
+    },
+    {
+      "ar": "الكيمياء",
+      "en": "Chemistry",
+      "he": "כימיה",
+      "icon": "chemistry"
+    },
+    {
+      "ar": "الفيزياء",
+      "en": "Physics",
+      "he": "פיזיקה",
+      "icon": "physics"
+    },
+    {
+      "ar": "الرياضيات",
+      "en": "Mathematics",
+      "he": "מתמטיקה",
+      "icon": "math"
+    },
+    {
+      "ar": "علوم الحاسوب",
+      "en": "Computer science",
+      "he": "מדעי המחשב",
+      "icon": "code"
+    },
+    {
+      "ar": "الهندسة",
+      "en": "Engineering",
+      "he": "הנדסה",
+      "icon": "gear"
+    }
+  ],
+  "values": [
+    {
+      "name": {
+        "ar": "الدعم المتبادل",
+        "en": "Mutual support",
+        "he": "תמיכה הדדית"
+      },
+      "text": {
+        "ar": "نساند بعضنا في مواجهة التحديات الأكاديمية والمهنية والشخصية، ونشارك خبراتنا وتجاربنا.",
+        "en": "We stand by each other through academic, professional and personal challenges, and share our knowledge and experience.",
+        "he": "אנחנו תומכים זה בזה מול אתגרים אקדמיים, מקצועיים ואישיים, ומשתפים בידע ובניסיון שלנו."
+      },
+      "icon": "community"
+    },
+    {
+      "name": {
+        "ar": "الانتماء",
+        "en": "Belonging",
+        "he": "שייכות"
+      },
+      "text": {
+        "ar": "نبني مجتمعًا يشعر فيه كل فرد بالانتماء، ويجد فيه مساحة آمنة للتواصل والمشاركة.",
+        "en": "We build a community where everyone belongs and finds a safe space to connect and take part.",
+        "he": "אנחנו בונים קהילה שבה כל אחד ואחת מרגישים שייכות ומוצאים מרחב בטוח להתחבר ולהשתתף."
+      },
+      "icon": "home"
+    },
+    {
+      "name": {
+        "ar": "التعاون",
+        "en": "Collaboration",
+        "he": "שיתוף פעולה"
+      },
+      "text": {
+        "ar": "نؤمن بقوة العمل المشترك وتبادل المعرفة والخبرات عبر التخصصات والمؤسسات الأكاديمية.",
+        "en": "We believe in working together and sharing knowledge and experience across disciplines and academic institutions.",
+        "he": "אנחנו מאמינים בכוחה של עבודה משותפת ובשיתוף ידע וניסיון בין תחומים ומוסדות אקדמיים."
+      },
+      "icon": "handshake"
+    },
+    {
+      "name": {
+        "ar": "التمكين",
+        "en": "Empowerment",
+        "he": "העצמה"
+      },
+      "text": {
+        "ar": "ندعم أعضاء المجتمع في تطوير مهاراتهم، تعزيز ثقتهم بقدراتهم، وتحقيق طموحاتهم.",
+        "en": "We help our members build their skills, grow their confidence and reach their goals.",
+        "he": "אנחנו מסייעים לחברי הקהילה לפתח מיומנויות, לחזק את הביטחון ביכולותיהם ולהגשים את שאיפותיהם."
+      },
+      "icon": "growth"
+    },
+    {
+      "name": {
+        "ar": "التمثيل",
+        "en": "Representation",
+        "he": "ייצוג"
+      },
+      "text": {
+        "ar": "نعمل على تعزيز حضور الباحثات والباحثين العرب وإبراز إنجازاتهم في الأكاديميا والصناعة.",
+        "en": "We work to strengthen the presence of Arab researchers and highlight their achievements in academia and industry.",
+        "he": "אנחנו פועלים לחיזוק הנוכחות של חוקרות וחוקרים ערבים ולהבלטת הישגיהם באקדמיה ובתעשייה."
+      },
+      "icon": "voice"
+    },
+    {
+      "name": {
+        "ar": "تكافؤ الفرص",
+        "en": "Equal opportunity",
+        "he": "שוויון הזדמנויות"
+      },
+      "text": {
+        "ar": "نسعى إلى إتاحة المعلومات والفرص والإرشاد لجميع أعضاء المجتمع، دون عوائق.",
+        "en": "We make information, opportunities and mentoring available to every member, without barriers.",
+        "he": "אנחנו שואפים להנגיש מידע, הזדמנויות וליווי לכל חברי הקהילה, ללא חסמים."
+      },
+      "icon": "open"
+    },
+    {
+      "name": {
+        "ar": "التطوّع والمبادرة",
+        "en": "Volunteering & initiative",
+        "he": "התנדבות ויוזמה"
+      },
+      "text": {
+        "ar": "نؤمن بالمسؤولية الجماعية، ونشجّع كل فرد على المبادرة والمساهمة في بناء المجتمع وتطويره.",
+        "en": "We believe in shared responsibility and encourage everyone to take initiative and help build and grow the community.",
+        "he": "אנחנו מאמינים באחריות משותפת ומעודדים כל אחד ואחת ליזום ולתרום לבניית הקהילה ולפיתוחה."
+      },
+      "icon": "heart"
+    }
+  ]
+}
