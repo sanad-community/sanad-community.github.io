@@ -1,0 +1,135 @@
+{
+ "action": "https://docs.google.com/forms/d/e/1FAIpQLSfK9xLw_KwOd4KsI0Bhz1Ti1GZ5hFoY0g4qTFDdTbK8iy5DmQ/formResponse",
+ "google": "",
+ "pageHistory": "0,1",
+ "saveTo": "submit_contact",
+ "kicker": {
+  "ar": "اقتراحات وتواصل",
+  "en": "Ideas & feedback",
+  "he": "הצעות ופניות"
+ },
+ "title": {
+  "ar": "عندكم فكرة أو اقتراح لسند؟",
+  "en": "Have an idea or suggestion for SANAD?",
+  "he": "יש לכם רעיון או הצעה לסנד?"
+ },
+ "intro": {
+  "ar": "اكتبوا لنا اقتراحًا، ملاحظة، رغبة في دعم سند، أو فكرة للتعاون. نقرأ كل رسالة. الاسم ووسائل التواصل اختيارية: اكتبوها إن أردتم أن نردّ عليكم.",
+  "en": "Send us a suggestion, a comment, an offer to support SANAD, or an idea for working together. We read every message. Your name and contact details are optional: add them if you'd like a reply.",
+  "he": "כתבו לנו הצעה, הערה, רצון לתמוך בסנד או רעיון לשיתוף פעולה. אנחנו קוראים כל הודעה. השם ופרטי הקשר אינם חובה: השאירו אותם אם תרצו שנחזור אליכם."
+ },
+ "done": {
+  "ar": "وصلتنا رسالتكم، شكرًا! 🌿",
+  "en": "We've got your message, thank you! 🌿",
+  "he": "ההודעה שלכם התקבלה, תודה! 🌿"
+ },
+ "groups": [
+  {
+   "id": "message",
+   "title": {
+    "ar": "رسالتكم",
+    "en": "Your message",
+    "he": "ההודעה שלכם"
+   },
+   "fields": [
+    {
+     "id": "169991738",
+     "label": "نوع الرسالة",
+     "en": "What is it about?",
+     "he": "במה מדובר?",
+     "type": "radio",
+     "required": true,
+     "options": [
+      {
+       "value": "اقتراح أو فكرة",
+       "en": "A suggestion or idea",
+       "he": "הצעה או רעיון"
+      },
+      {
+       "value": "ملاحظة على شيء موجود",
+       "en": "Feedback on something that exists",
+       "he": "הערה על משהו קיים"
+      },
+      {
+       "value": "أريد دعم سند أو رعاية لقاء",
+       "en": "I'd like to support SANAD or sponsor a meetup",
+       "he": "אני רוצה לתמוך בסנד או לחסות מפגש"
+      },
+      {
+       "value": "تعاون مع مؤسسة أو مبادرة",
+       "en": "A partnership with an institution or initiative",
+       "he": "שיתוף פעולה עם מוסד או יוזמה"
+      },
+      {
+       "value": "آخر",
+       "en": "Other",
+       "he": "אחר"
+      }
+     ],
+     "save": "kind"
+    },
+    {
+     "id": "1250446303",
+     "label": "ما موضوع رسالتكم؟",
+     "en": "What is it about?",
+     "he": "במה מדובר?",
+     "type": "text",
+     "required": false,
+     "showIf": {
+      "id": "169991738",
+      "value": "آخر"
+     },
+     "save": "kind_other"
+    },
+    {
+     "id": "666940261",
+     "label": "الرسالة",
+     "en": "Message",
+     "he": "ההודעה",
+     "type": "textarea",
+     "required": true,
+     "save": "body"
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "title": {
+    "ar": "التواصل (اختياري، لكن إن أردتم ردًّا منّا فنرجو تعبئته)",
+    "en": "Contact (optional, but please fill it in if you'd like a reply)",
+    "he": "פרטי קשר (לא חובה, אבל מלאו אם תרצו שנחזור אליכם)"
+   },
+   "fields": [
+    {
+     "id": "603416452",
+     "label": "الاسم",
+     "en": "Name",
+     "he": "שם",
+     "type": "text",
+     "required": false,
+     "save": "name"
+    },
+    {
+     "id": "1463536753",
+     "label": "البريد الإلكتروني",
+     "en": "Email",
+     "he": "אימייל",
+     "type": "email",
+     "required": false,
+     "once": true,
+     "save": "email"
+    },
+    {
+     "id": "1025477957",
+     "label": "رقم الهاتف",
+     "en": "Phone number",
+     "he": "מספר טלפון",
+     "type": "tel",
+     "required": false,
+     "once": true,
+     "save": "phone"
+    }
+   ]
+  }
+ ]
+}

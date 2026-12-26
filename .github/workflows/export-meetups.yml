@@ -1,0 +1,65 @@
+# Meetups are edited on the admin page (admin/), which saves them in the SANAD database.
+# Every 30 minutes (and on demand via "Run workflow") this copies them into the site's data files
+# (upcoming, past, and each university's defaults), then saves the pages again with their text in the HTML for
+# search engines (scripts/prerender.mjs), and commits only if something changed. It also runs when the site's
+# content changes (e.g. an edit in Pages CMS), so those saved pages never fall behind.
+# The meetups Apps Script reads the same files. Uses only the public read access (no secret needed).
+name: Publish meetups from the admin page
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    branches: [main]
+    paths: ["data/**", "content.js", "app.js", "index.html", "programs.html", "team.html", "privacy.html", "program.html"]
+  workflow_dispatch:
+
+concurrency:
+  group: meetups
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # If the site changes while this runs (another push in the same seconds), the push below is turned away
+      # (it never overwrites newer work). Then it takes a fresh copy of the site and does it all again: up to 3 tries.
+      - name: Publish the meetups (export, save the pages, commit)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHROME: google-chrome
+        run: |
+          git config user.name "sanad-meetups-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            # the meetup files from the database
+            python3 scripts/export_meetups.py --out data
+            # the pages with their text, for search engines (if this fails, the meetups are still published)
+            node scripts/prerender.mjs || echo "::warning::prerender failed; the pages keep their previous text"
+            # (m/: each meetup's share page; the saved pages and the sitemap from prerender.mjs)
+            git add -A data/meetups.json data/meetups-past.json data/meetup-defaults.json
+            git add -A m 2>/dev/null || true
+            git add -A ./*.html sitemap.xml
+            if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+            # the site keeps a single commit (no history): replace main with one commit of the current files,
+            # only if main hasn't moved since this copy was taken
+            OLD=$(git rev-parse HEAD)
+            NEW=$(git commit-tree "$(git write-tree)" -m "SANAD community website")
+            if git push --force-with-lease=main:"$OLD" origin "$NEW:refs/heads/main"; then
+              # pushes made with the workflow token don't trigger a Pages build by themselves
+              gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+              exit 0
+            fi
+            echo "The site changed meanwhile (try $try of 3): taking a fresh copy and doing it again"
+            sleep $((try * 10))
+            git fetch --depth=1 origin main
+            git reset --hard FETCH_HEAD
+            git clean -fdq -- data m
+          done
+          echo "::error::The site kept changing during 3 tries; the next run will publish the meetups"
+          exit 1
