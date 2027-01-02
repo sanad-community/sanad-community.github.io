@@ -1,0 +1,462 @@
+{
+  "founder": {
+    "name": {
+      "ar": "فادي خطيب",
+      "en": "Fadi Khatib"
+    },
+    "affiliation": {
+      "ar": "معهد وايزمان للعلوم",
+      "en": "Weizmann Institute of Science",
+      "he": "מכון ויצמן למדע"
+    },
+    "photo": "images/team/fadi.jpg",
+    "link": "https://fadikhatib.github.io"
+  },
+  "teams": [
+    {
+      "id": "meetups",
+      "name": {
+        "ar": "المجتمعات المحلية",
+        "en": "Local communities",
+        "he": "הקהילות המקומיות"
+      },
+      "text": {
+        "ar": "يعمل على بناء وتطوير مجتمعات سند المحلية في مختلف الجامعات والمؤسسات البحثية، وتنظيم اللقاءات الشهرية والفعاليات الأكاديمية والاجتماعية.",
+        "en": "Builds and grows SANAD's local communities at universities and research institutions, and organizes the monthly meetups and academic and social events.",
+        "he": "בונה ומפתח את הקהילות המקומיות של סנד באוניברסיטאות ובמוסדות מחקר, ומארגן את המפגשים החודשיים ואירועים אקדמיים וחברתיים."
+      },
+      "lead": {
+        "name": {
+          "ar": "جنان حجاجرة",
+          "en": "Jenan Hajajra"
+        },
+        "affiliation": {
+          "ar": "جامعة تل أبيب",
+          "en": "Tel Aviv University",
+          "he": "אוניברסיטת תל אביב"
+        },
+        "photo": "images/team/jenan.jpg",
+        "link": "https://www.linkedin.com/in/jenan-hajajra-98445627b/",
+        "gender": "f"
+      },
+      "members": [
+        {
+          "name": {
+            "ar": "دنيا خوري",
+            "en": "Donya Khoury"
+          },
+          "affiliation": {
+            "ar": "جامعة تل أبيب",
+            "en": "Tel Aviv University",
+            "he": "אוניברסיטת תל אביב"
+          },
+          "photo": "images/team/donya.jpg",
+          "link": "https://www.linkedin.com/in/donya-khoury-a03063280/"
+        },
+        {
+          "name": {
+            "ar": "عرين عويسات",
+            "en": "Areen Awesat"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "link": "https://www.linkedin.com/in/areen-awesat-867693409/",
+          "photo": "images/team/areen.jpg"
+        },
+        {
+          "name": {
+            "ar": "محمود أبو رميلة",
+            "en": "Mahmoud Abu-Rmilah"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "photo": "images/team/mahmoud.jpg"
+        },
+        {
+          "name": {
+            "ar": "نوار إغبارية",
+            "en": "Nwar Egbaria"
+          },
+          "role": {
+            "ar": "",
+            "en": ""
+          },
+          "affiliation": {
+            "ar": "الجامعة العبرية في القدس",
+            "en": "Hebrew University of Jerusalem",
+            "he": "האוניברסיטה העברית בירושלים"
+          },
+          "photo": "images/team/nwar.jpg",
+          "link": "https://www.linkedin.com/in/nwar-egbaria-240997239/"
+        },
+        {
+          "name": {
+            "ar": "مريم إغبارية",
+            "en": "Mariam Egbaria"
+          },
+          "affiliation": {
+            "ar": "الجامعة العبرية في القدس",
+            "en": "Hebrew University of Jerusalem",
+            "he": "האוניברסיטה העברית בירושלים"
+          },
+          "link": "https://www.linkedin.com/in/mariam-egbaria-489633298/",
+          "photo": "images/team/mariam.jpg"
+        },
+        {
+          "name": {
+            "ar": "تيماء بطحيش",
+            "en": "Taima Bathish"
+          },
+          "affiliation": {
+            "ar": "معهد التخنيون",
+            "en": "Technion",
+            "he": "הטכניון"
+          },
+          "link": "https://www.linkedin.com/in/tyma-batheesh-0b20a21b6/"
+        }
+      ],
+      "keepOrder": true,
+      "openings": []
+    },
+    {
+      "id": "social",
+      "name": {
+        "ar": "التواصل الاجتماعي",
+        "en": "Social media",
+        "he": "רשתות חברתיות"
+      },
+      "text": {
+        "ar": "يتولّى تطوير حضور سند على منصّات التواصل الاجتماعي، إنتاج المحتوى، التعريف بمبادرات المجتمع وفعالياته وأعضائه، وإبراز مسيرات الباحثات والباحثين العرب.",
+        "en": "Grows SANAD's presence on social media, creates content, introduces the community's initiatives, events and members, and highlights the journeys of Arab researchers.",
+        "he": "מפתח את הנוכחות של סנד ברשתות החברתיות, מפיק תוכן, מציג את היוזמות, האירועים והחברים של הקהילה, ומאיר את הדרך של חוקרות וחוקרים ערבים."
+      },
+      "lead": {
+        "name": {
+          "ar": "سنا خطيب",
+          "en": "Sana Khatib"
+        },
+        "affiliation": {
+          "ar": "معهد وايزمان للعلوم",
+          "en": "Weizmann Institute of Science",
+          "he": "מכון ויצמן למדע"
+        },
+        "link": "https://www.linkedin.com/in/sana-khatib/",
+        "photo": "images/team/sana.jpg",
+        "gender": "f"
+      },
+      "members": [
+        {
+          "name": {
+            "ar": "جولان ناصر",
+            "en": "Jolan Nassir"
+          },
+          "role": {
+            "ar": "مسؤولة المحتوى",
+            "en": "Content lead",
+            "he": "אחראית תוכן"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "link": "https://www.linkedin.com/in/jolan-nassir-320b3123b/",
+          "photo": "images/team/jolan.jpg",
+          "pinned": true
+        },
+        {
+          "name": {
+            "ar": "سليمة أبو ربيع",
+            "en": "Salima Abu Rabe'a"
+          },
+          "affiliation": {
+            "ar": "جامعة تل أبيب",
+            "en": "Tel Aviv University",
+            "he": "אוניברסיטת תל אביב"
+          },
+          "link": "https://www.linkedin.com/in/salimaaburabea/",
+          "photo": "images/team/salima.jpg"
+        },
+        {
+          "name": {
+            "ar": "جونا خطيب",
+            "en": "Juna Khatib"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "link": "https://www.linkedin.com/in/juna-khatib-2b388034a/",
+          "photo": "images/team/juna.jpg"
+        },
+        {
+          "name": {
+            "ar": "عدن ميعاري",
+            "en": "Adan Miari"
+          },
+          "affiliation": {
+            "ar": "جامعة تل أبيب",
+            "en": "Tel Aviv University",
+            "he": "אוניברסיטת תל אביב"
+          },
+          "link": "https://www.linkedin.com/in/adan-miari/",
+          "photo": "images/team/adan.jpg"
+        },
+        {
+          "name": {
+            "ar": "ديما خطيب",
+            "en": "Dima Khatib"
+          },
+          "affiliation": {
+            "ar": "الجامعة العبرية في القدس",
+            "en": "Hebrew University of Jerusalem",
+            "he": "האוניברסיטה העברית בירושלים"
+          },
+          "link": "https://www.linkedin.com/in/dima-khatib-87a444434/",
+          "photo": "images/team/dima.jpg"
+        },
+        {
+          "name": {
+            "ar": "شهد شيوخي",
+            "en": "Shahd Ashouokhi"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "link": "https://www.linkedin.com/in/shahd-ashouokhi-59b595160/"
+        }
+      ],
+      "openings": []
+    },
+    {
+      "id": "mentorship",
+      "name": {
+        "ar": "الإرشاد والتوجيه الأكاديمي والمهني",
+        "en": "Academic and career guidance",
+        "he": "ליווי והכוונה אקדמית ומקצועית"
+      },
+      "text": {
+        "ar": "يعمل على تطوير برامج الإرشاد الشخصي «سندك»، تنظيم اللقاءات وورشات العمل الإرشادية، وتشجيع طلاب وطالبات البكالوريوس على التوجّه نحو الألقاب المتقدمة والبحث العلمي.",
+        "en": "Develops the Sanadak personal mentoring programs, organizes guidance meetings and workshops, and encourages undergraduates towards graduate degrees and research.",
+        "he": "מפתח את תוכניות הליווי האישי Sanadak, מארגן מפגשים וסדנאות הכוונה, ומעודד סטודנטים לתואר ראשון לפנות לתארים מתקדמים ולמחקר."
+      },
+      "lead": {
+        "name": {
+          "ar": "ريما صغير",
+          "en": "Rima Sghayer"
+        },
+        "affiliation": {
+          "ar": "جامعة تل أبيب",
+          "en": "Tel Aviv University",
+          "he": "אוניברסיטת תל אביב"
+        },
+        "link": "https://www.linkedin.com/in/rima-sghayer-0b1292316/",
+        "photo": "images/team/rima.jpg",
+        "gender": "f"
+      },
+      "members": [
+        {
+          "name": {
+            "ar": "حلا مجادلة",
+            "en": "Hala Majadly"
+          },
+          "role": {
+            "ar": "",
+            "en": ""
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "photo": "images/team/hala-majadly.jpg",
+          "link": "https://www.linkedin.com/in/halamajadly"
+        },
+        {
+          "name": {
+            "ar": "محمد طيبي",
+            "en": "Muhammad Tibi"
+          },
+          "affiliation": {
+            "ar": "معهد التخنيون",
+            "en": "Technion",
+            "he": "הטכניון"
+          },
+          "photo": "images/team/muhammad-tibi.jpg",
+          "link": "https://www.linkedin.com/in/muhammad-tibi/"
+        }
+      ],
+      "openings": []
+    },
+    {
+      "id": "networking",
+      "name": {
+        "ar": "ملتقيات سند",
+        "en": "SANAD Gatherings",
+        "he": "מפגשי סנד"
+      },
+      "text": {
+        "ar": "يعمل على تنظيم لقاءات قطرية تجمع أعضاء سند من مختلف الجامعات والتخصصات، وتوفّر مساحات للحوار، تبادل الأفكار والتجارب، والتشبيك.",
+        "en": "Organizes nationwide gatherings for SANAD members from different universities and fields, with room for conversation, sharing ideas and experiences, and networking.",
+        "he": "מארגן מפגשים ארציים לחברי סנד מאוניברסיטאות ותחומים שונים, עם מקום לשיח, לשיתוף רעיונות וחוויות ולנטוורקינג."
+      },
+      "lead": {
+        "name": {
+          "ar": "حلا شاهين",
+          "en": "Hala Shahen"
+        },
+        "role": {
+          "ar": "",
+          "en": ""
+        },
+        "affiliation": {
+          "ar": "معهد التخنيون",
+          "en": "Technion",
+          "he": "הטכניון"
+        },
+        "photo": "images/team/hala.jpg",
+        "link": "https://www.linkedin.com/in/hala-shahen/",
+        "gender": "f"
+      },
+      "members": [
+        {
+          "name": {
+            "ar": "وجد منادرة",
+            "en": "Wajd Manadre"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "link": "https://www.linkedin.com/in/wajd-manadre/",
+          "photo": "images/team/wajd.jpg",
+          "pinned": true
+        },
+        {
+          "name": {
+            "ar": "دعاء مساد",
+            "en": "Doaa Massad"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "link": "https://www.linkedin.com/in/doaamassad/",
+          "photo": "images/team/doaa.jpg"
+        }
+      ],
+      "openings": []
+    },
+    {
+      "id": "postdocs",
+      "name": {
+        "ar": "مجتمع باحثي ما بعد الدكتوراه العرب",
+        "en": "Arab Postdocs Community",
+        "he": "קהילת הפוסט־דוקטורנטים הערבים"
+      },
+      "text": {
+        "ar": "يعمل على بناء شبكة تجمع باحثي ما بعد الدكتوراه العرب، خصوصًا في الخارج، تعزيز التواصل بينهم وبين أعضاء الهيئات التدريسية، وتنظيم اللقاءات المشتركة.",
+        "en": "Builds a network of Arab postdocs, especially abroad, connects them with faculty members, and organizes joint meetups.",
+        "he": "בונה רשת של פוסט־דוקטורנטים ערבים, בעיקר בחו״ל, מחזק את הקשר בינם לבין חברי סגל, ומארגן מפגשים משותפים."
+      },
+      "showEmpty": true,
+      "members": [
+        {
+          "name": {
+            "ar": "مهران شحادة",
+            "en": "Mahran Shehadeh"
+          },
+          "affiliation": {
+            "ar": "المعاهد الوطنية للعلوم والتكنولوجيا الكمّية (QST)، اليابان",
+            "en": "National Institutes for Quantum Science and Technology (QST), Japan",
+            "he": "המכונים הלאומיים למדע וטכנולוגיה קוונטיים (QST), יפן"
+          },
+          "link": "https://www.linkedin.com/in/mahran-shehad%C3%A9h-ph-d-791019162/",
+          "link2": "https://mahranshehadeh.github.io/",
+          "photo": "images/team/mahran.jpg"
+        }
+      ],
+      "seeking": true,
+      "openings": []
+    },
+    {
+      "id": "partnerships",
+      "name": {
+        "ar": "الشراكات والتعاون",
+        "en": "Partnerships & collaborations",
+        "he": "שותפויות ושיתופי פעולה"
+      },
+      "text": {
+        "ar": "يعمل على بناء علاقات وشراكات مع المؤسسات الأكاديمية والبحثية والمبادرات المجتمعية والمهنية، تطوير مشاريع مشتركة، وتوسيع الفرص المتاحة لأعضاء سند.",
+        "en": "Builds relationships and partnerships with academic and research institutions and with community and professional initiatives, develops joint projects, and widens the opportunities open to SANAD members.",
+        "he": "בונה קשרים ושותפויות עם מוסדות אקדמיים ומחקריים ועם יוזמות קהילתיות ומקצועיות, מפתח פרויקטים משותפים ומרחיב את ההזדמנויות לחברי סנד."
+      },
+      "members": [
+        {
+          "name": {
+            "ar": "فادي خطيب",
+            "en": "Fadi Khatib"
+          },
+          "affiliation": {
+            "ar": "معهد وايزمان للعلوم",
+            "en": "Weizmann Institute of Science",
+            "he": "מכון ויצמן למדע"
+          },
+          "photo": "images/team/fadi.jpg",
+          "link": "https://fadikhatib.github.io"
+        }
+      ],
+      "showEmpty": true,
+      "seeking": true,
+      "openings": []
+    },
+    {
+      "id": "other",
+      "name": {
+        "ar": "متطوّعون آخرون",
+        "en": "Other volunteers",
+        "he": "מתנדבים נוספים"
+      },
+      "text": {
+        "ar": "متطوّعون يساهمون في مشاريع ومبادرات مختلفة في سند.",
+        "en": "Volunteers contributing to various SANAD projects and initiatives.",
+        "he": "מתנדבים שתורמים לפרויקטים וליוזמות שונות של סנד."
+      }
+    }
+  ],
+  "pastVolunteers": [
+    {
+      "name": {
+        "ar": "دنيا إدلبي",
+        "en": "Dunya Edilbi"
+      },
+      "team": {
+        "ar": "اللقاءات المحلية",
+        "en": "Local meetups",
+        "he": "מפגשים מקומיים"
+      }
+    },
+    {
+      "name": {
+        "ar": "أنغام إبراهيم",
+        "en": "Angham Ibraheem"
+      },
+      "team": {
+        "ar": "استقطاب الطلاب",
+        "en": "Student outreach",
+        "he": "גיוס סטודנטים"
+      }
+    }
+  ]
+}

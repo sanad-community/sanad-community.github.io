@@ -1,0 +1,24 @@
+{
+  "forms": [
+    {
+      "key": "join",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScWx33Md9YNV4vNYIGhpGLdU5R0ZIsxxbKbPrXJoleWdHvAgA/viewform",
+      "google": "https://forms.gle/wwqB7hA7KaAkeSjs6"
+    },
+    {
+      "key": "meetup",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfpF_Lu_o4BnxDX3c09US5EMJTE23oaEGfRoylqSduWD1_WbQ/viewform",
+      "google": "https://docs.google.com/forms/d/e/1FAIpQLSfpF_Lu_o4BnxDX3c09US5EMJTE23oaEGfRoylqSduWD1_WbQ/viewform"
+    },
+    {
+      "key": "volunteer",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe2QtZ6Lou3ulIJobODEgQPiwvD3fqTk_elaCTHeSK45TaC-A/viewform",
+      "google": "https://docs.google.com/forms/d/e/1FAIpQLSe2QtZ6Lou3ulIJobODEgQPiwvD3fqTk_elaCTHeSK45TaC-A/viewform"
+    },
+    {
+      "key": "speakers",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQxS20leKPsc5o9U1_KZ0W3nUaUFreQ51OwYuqwMxKODk1vQ/viewform",
+      "google": "https://docs.google.com/forms/d/e/1FAIpQLSdQxS20leKPsc5o9U1_KZ0W3nUaUFreQ51OwYuqwMxKODk1vQ/viewform"
+    }
+  ]
+}

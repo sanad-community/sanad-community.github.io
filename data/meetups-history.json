@@ -1,0 +1,302 @@
+{
+  "meetupsHistory": [
+    {
+      "id": "2026-11-30-huji",
+      "university": "الجامعة العبرية في القدس",
+      "date": "2026-11-30",
+      "start": "17:00",
+      "place": {
+        "ar": "مبنى سيلبرمان، حرم جفعات رام"
+      },
+      "speaker": {
+        "ar": "نوار إغبارية"
+      },
+      "title": {
+        "ar": "سرّ الجزيئات المرآتيّة: كيف يمكن لصورتين متشابهتين أن تصنعا عالمين مختلفين؟"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-11-30-huji.jpg",
+          "caption": {
+            "ar": "سرّ الجزيئات المرآتيّة: كيف يمكن لصورتين متشابهتين أن تصنعا عالمين مختلفين؟ · نوار إغبارية"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DgINqjOoqtN/"
+    },
+    {
+      "id": "2026-11-17-weizmann-institute",
+      "university": "معهد وايزمان للعلوم",
+      "date": "2026-11-17",
+      "start": "17:00",
+      "speaker": {
+        "ar": "محمود أبو رميلة"
+      },
+      "title": {
+        "ar": "النيوترينو: الجسيم الشبح الذي يحمل رسائل من الكون"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-11-17-weizmann-institute.jpg",
+          "caption": {
+            "ar": "النيوترينو: الجسيم الشبح الذي يحمل رسائل من الكون · محمود أبو رميلة"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DfhjMEoo1-G/"
+    },
+    {
+      "id": "2026-11-04-tau",
+      "university": "جامعة تل أبيب",
+      "date": "2026-11-04",
+      "start": "17:00",
+      "place": {
+        "ar": "مكتبة الطب"
+      },
+      "speaker": {
+        "ar": "جولان ناصر"
+      },
+      "title": {
+        "ar": "حين يتحكّم الضوء بالدماغ: الاكتشاف الذي استحقّ جائزة نوبل في الطب 2026"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-11-04-tau.jpg",
+          "caption": {
+            "ar": "حين يتحكّم الضوء بالدماغ: الاكتشاف الذي استحقّ جائزة نوبل في الطب 2026 · جولان ناصر"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DfIUodOoi2k/"
+    },
+    {
+      "id": "2026-10-06-huji",
+      "university": "الجامعة العبرية في القدس",
+      "date": "2026-10-06",
+      "start": "17:00",
+      "place": {
+        "ar": "حرم عين كارم"
+      },
+      "speaker": {
+        "ar": "د. إيمان خطيب-مصالحة"
+      },
+      "title": {
+        "ar": "من التحديات إلى الإنجاز: رحلة أكاديمية وتجربة شخصية"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-10-06-huji.jpg",
+          "caption": {
+            "ar": "من التحديات إلى الإنجاز: رحلة أكاديمية وتجربة شخصية · د. إيمان خطيب-مصالحة"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/Dd_oqGqoRTW/"
+    },
+    {
+      "id": "2026-08-26-huji",
+      "university": "الجامعة العبرية في القدس",
+      "date": "2026-08-26",
+      "start": "18:00",
+      "end": "20:00",
+      "place": {
+        "ar": "حرم جفعات رام"
+      },
+      "speaker": {
+        "ar": "د. يوسف فرج"
+      },
+      "title": {
+        "ar": "من المختبر إلى سوق العمل: قصتي في عالم الريادة"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-08-26-huji.jpg",
+          "caption": {
+            "ar": "من المختبر إلى سوق العمل: قصتي في عالم الريادة · د. يوسف فرج"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DcTxKbrI7Xg/"
+    },
+    {
+      "id": "2026-07-27-weizmann-institute",
+      "university": "معهد وايزمان للعلوم",
+      "date": "2026-07-27",
+      "start": "17:00",
+      "speaker": {
+        "ar": "د. رازي زيدان"
+      },
+      "title": {
+        "ar": "ورشة تفاعلية: التخمير الطبيعي"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-07-27-weizmann-institute.jpg",
+          "caption": {
+            "ar": "ورشة تفاعلية: التخمير الطبيعي · د. رازي زيدان"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DbQ98-HotLC/"
+    },
+    {
+      "id": "2026-07-21-tau",
+      "university": "جامعة تل أبيب",
+      "date": "2026-07-21",
+      "start": "17:00",
+      "place": {
+        "ar": "مكتبة الطب"
+      },
+      "speaker": {
+        "ar": "د. يارا إغبارية"
+      },
+      "title": {
+        "ar": "موسّعات الوعي: من الجدل إلى المختبر"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-07-21-tau.jpg",
+          "caption": {
+            "ar": "موسّعات الوعي: من الجدل إلى المختبر · د. يارا إغبارية"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DasrrVboW3C/"
+    },
+    {
+      "id": "2026-06-16-weizmann-institute",
+      "university": "معهد وايزمان للعلوم",
+      "date": "2026-06-16",
+      "start": "17:00",
+      "place": {
+        "ar": "مبنى ماير، غرفة 106"
+      },
+      "speaker": {
+        "ar": "د. محمود عمر"
+      },
+      "title": {
+        "ar": "هل الذكاء الاصطناعي مجرّد مرآة ذكية؟"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-06-16-weizmann-institute.jpg",
+          "caption": {
+            "ar": "هل الذكاء الاصطناعي مجرّد مرآة ذكية؟ · د. محمود عمر"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DZfYPWco4It/"
+    },
+    {
+      "id": "2026-06-02-tau",
+      "university": "جامعة تل أبيب",
+      "date": "2026-06-02",
+      "start": "18:00",
+      "place": {
+        "ar": "مكتبة الطب"
+      },
+      "speaker": {
+        "ar": "دنيا خوري"
+      },
+      "title": {
+        "ar": "كيف تعيد دراسة الحمض النووي القديم كتابة تاريخ تطوّر الإنسان؟"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-06-02-tau.jpg",
+          "caption": {
+            "ar": "كيف تعيد دراسة الحمض النووي القديم كتابة تاريخ تطوّر الإنسان؟ · دنيا خوري"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DY7pcipoQoB/"
+    },
+    {
+      "id": "2026-01-27-weizmann-institute",
+      "university": "معهد وايزمان للعلوم",
+      "date": "2026-01-27",
+      "start": "17:00",
+      "place": {
+        "ar": "مبنى ماير 106"
+      },
+      "speaker": {
+        "ar": "د. لورا فهدان"
+      },
+      "title": {
+        "ar": "آليات نمو وتجدّد الأعصاب: من ذبابة الفاكهة إلى الإنسان"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2026-01-27-weizmann-institute.jpg",
+          "caption": {
+            "ar": "آليات نمو وتجدّد الأعصاب: من ذبابة الفاكهة إلى الإنسان · د. لورا فهدان"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DT8chrpiC1B/"
+    },
+    {
+      "id": "2025-12-22-weizmann-institute",
+      "university": "معهد وايزمان للعلوم",
+      "date": "2025-12-22",
+      "start": "17:00",
+      "speaker": {
+        "ar": "دنيا خوري"
+      },
+      "title": {
+        "ar": "كيف تعيد دراسة الحمض النووي القديم كتابة تاريخ تطوّر الإنسان؟"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2025-12-22-weizmann-institute.jpg",
+          "caption": {
+            "ar": "كيف تعيد دراسة الحمض النووي القديم كتابة تاريخ تطوّر الإنسان؟ · دنيا خوري"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DSe9AEQCI5W/"
+    },
+    {
+      "id": "2025-11-24-weizmann-institute",
+      "university": "معهد وايزمان للعلوم",
+      "date": "2025-11-24",
+      "start": "17:00",
+      "speaker": {
+        "ar": "شادي طالب عمر"
+      },
+      "title": {
+        "ar": "من بابل إلى أوغاريت: جذور العلوم التي صنعت حضارتنا"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2025-11-24-weizmann-institute.jpg",
+          "caption": {
+            "ar": "من بابل إلى أوغاريت: جذور العلوم التي صنعت حضارتنا · شادي طالب عمر"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DRQIVf5CJid/"
+    },
+    {
+      "id": "2025-10-29-weizmann-institute",
+      "university": "معهد وايزمان للعلوم",
+      "date": "2025-10-29",
+      "start": "17:00",
+      "speaker": {
+        "ar": "د. تسنيم برية"
+      },
+      "title": {
+        "ar": "من الكربون إلى الحياة: كيف نمكّن البكتيريا من بناء كتلتها الحيوية بالكامل اعتمادًا على ثاني أكسيد الكربون فقط؟"
+      },
+      "photos": [
+        {
+          "src": "images/meetups/2025-10-29-weizmann-institute.jpg",
+          "caption": {
+            "ar": "من الكربون إلى الحياة: كيف نمكّن البكتيريا من بناء كتلتها الحيوية بالكامل اعتمادًا على ثاني أكسيد الكربون فقط؟ · د. تسنيم برية"
+          }
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DQbQSwICCaA/"
+    }
+  ]
+}

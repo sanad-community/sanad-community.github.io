@@ -1,0 +1,7 @@
+# Originals and source files (not part of the public site)
+for_dev/
+*.pdf
+.DS_Store
+
+# Local demo of the members directory with made-up people (never published)
+_demo/

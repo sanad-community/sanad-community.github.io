@@ -1,0 +1,104 @@
+{
+  "communities": [
+    {
+      "name": {
+        "ar": "معهد وايزمان للعلوم",
+        "en": "Weizmann Institute of Science",
+        "he": "מכון ויצמן למדע"
+      },
+      "short": {
+        "ar": "معهد وايزمان",
+        "en": "Weizmann Institute",
+        "he": "מכון ויצמן"
+      },
+      "status": "active",
+      "cal": {
+        "ar": "وايزمان",
+        "en": "Weizmann",
+        "he": "ויצמן"
+      }
+    },
+    {
+      "name": {
+        "ar": "جامعة تل أبيب",
+        "en": "Tel Aviv University",
+        "he": "אוניברסיטת תל אביב"
+      },
+      "short": {
+        "ar": "جامعة تل أبيب",
+        "en": "TAU",
+        "he": "אוניברסיטת תל אביב"
+      },
+      "status": "active",
+      "cal": {
+        "ar": "تل أبيب",
+        "en": "TAU",
+        "he": "ת״א"
+      }
+    },
+    {
+      "name": {
+        "ar": "الجامعة العبرية في القدس",
+        "en": "Hebrew University of Jerusalem",
+        "he": "האוניברסיטה העברית בירושלים"
+      },
+      "short": {
+        "ar": "الجامعة العبرية",
+        "en": "HUJI",
+        "he": "העברית"
+      },
+      "status": "active",
+      "cal": {
+        "ar": "العبرية",
+        "en": "HUJI",
+        "he": "העברית"
+      }
+    },
+    {
+      "name": {
+        "ar": "معهد التخنيون",
+        "en": "Technion",
+        "he": "הטכניון"
+      },
+      "short": {
+        "ar": "التخنيون",
+        "en": "Technion",
+        "he": "הטכניון"
+      },
+      "status": "forming",
+      "note": {
+        "ar": "الافتتاح في كانون الثاني",
+        "en": "Opening in January",
+        "he": "הפתיחה בינואר"
+      },
+      "cal": {
+        "ar": "التخنيون",
+        "en": "Technion",
+        "he": "הטכניון"
+      }
+    },
+    {
+      "name": {
+        "ar": "جامعة بن غوريون",
+        "en": "Ben-Gurion University",
+        "he": "אוניברסיטת בן־גוריון"
+      },
+      "short": {
+        "ar": "بن غوريون",
+        "en": "BGU",
+        "he": "בן־גוריון"
+      },
+      "status": "planned",
+      "note": {
+        "ar": "خلال الفصل الدراسي الثاني",
+        "en": "During the second semester",
+        "he": "במהלך הסמסטר השני"
+      },
+      "cal": {
+        "ar": "بن غوريون",
+        "en": "BGU",
+        "he": "בן־גוריון"
+      }
+    }
+  ]
+}

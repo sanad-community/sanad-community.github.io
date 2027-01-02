@@ -1,0 +1,186 @@
+{
+ "preview": true,
+ "action": "",
+ "google": "",
+ "pageHistory": "0",
+ "kicker": {
+  "ar": "باحث تحت المجهر",
+  "en": "Researcher in the Spotlight",
+  "he": "חוקר/ת בזרקור"
+ },
+ "title": {
+  "ar": "اقترحوا باحثًا أو باحثة للمقابلة القادمة",
+  "en": "Nominate a researcher for the next interview",
+  "he": "הציעו חוקר או חוקרת לראיון הבא"
+ },
+ "intro": {
+  "ar": "نبحث عن تجارب متنوّعة: من طالب ماجستير في بداية مسيرته، إلى باحث في الصناعة أو أستاذ جامعي. يمكنكم أيضًا ترشيح أنفسكم.",
+  "en": "We're looking for a range of experiences, from a Master's student just starting out to a researcher in industry or a professor. You can also nominate yourself.",
+  "he": "אנחנו מחפשים חוויות מגוונות, מסטודנט לתואר שני בתחילת הדרך ועד חוקרת בתעשייה או פרופסור. אפשר גם להציע את עצמכם."
+ },
+ "done": {
+  "ar": "وصلنا ترشيحكم، شكرًا! 🌿",
+  "en": "We've got your nomination, thank you! 🌿",
+  "he": "ההצעה שלכם התקבלה, תודה! 🌿"
+ },
+ "groups": [
+  {
+   "id": "nominee",
+   "title": {
+    "ar": "الباحث/ة",
+    "en": "The researcher",
+    "he": "החוקר/ת"
+   },
+   "fields": [
+    {
+     "id": "who",
+     "label": "الترشيح",
+     "en": "Who are you nominating?",
+     "he": "את מי אתם מציעים?",
+     "type": "radio",
+     "required": true,
+     "options": [
+      {
+       "value": "أرشّح نفسي",
+       "en": "Myself",
+       "he": "את עצמי"
+      },
+      {
+       "value": "أرشّح شخصًا آخر",
+       "en": "Someone else",
+       "he": "מישהו אחר"
+      }
+     ]
+    },
+    {
+     "id": "nominee_name",
+     "label": "اسم الباحث/ة",
+     "en": "Researcher's name",
+     "he": "שם החוקר/ת",
+     "type": "text",
+     "required": true
+    },
+    {
+     "id": "stage",
+     "label": "المرحلة الأكاديمية أو المهنية",
+     "en": "Academic or career stage",
+     "he": "השלב האקדמי או המקצועי",
+     "type": "radio",
+     "required": false,
+     "options": [
+      {
+       "value": "طالب/ة ماجستير",
+       "en": "Master's student",
+       "he": "סטודנט/ית לתואר שני"
+      },
+      {
+       "value": "طالب/ة دكتوراه",
+       "en": "PhD student",
+       "he": "דוקטורנט/ית"
+      },
+      {
+       "value": "باحث/ة ما بعد الدكتوراه",
+       "en": "Postdoc",
+       "he": "פוסט־דוקטורנט/ית"
+      },
+      {
+       "value": "عضو/ة هيئة تدريسية",
+       "en": "Faculty member",
+       "he": "חבר/ת סגל"
+      },
+      {
+       "value": "باحث/ة في الصناعة",
+       "en": "Researcher in industry",
+       "he": "חוקר/ת בתעשייה"
+      },
+      {
+       "value": "أخرى",
+       "en": "Other",
+       "he": "אחר"
+      }
+     ]
+    },
+    {
+     "id": "institution",
+     "label": "الجامعة أو المؤسسة",
+     "en": "University or institution",
+     "he": "אוניברסיטה או מוסד",
+     "type": "text",
+     "required": false
+    },
+    {
+     "id": "field",
+     "label": "المجال البحثي",
+     "en": "Research field",
+     "he": "תחום המחקר",
+     "type": "text",
+     "required": false
+    },
+    {
+     "id": "why",
+     "label": "لماذا تقترحونه/ا؟",
+     "en": "Why are you suggesting them?",
+     "he": "למה אתם מציעים אותו/ה?",
+     "type": "textarea",
+     "required": true,
+     "hint": "عن البحث، المسيرة، أو التجربة التي تودّون أن نسمع عنها."
+    },
+    {
+     "id": "links",
+     "label": "روابط (اختياري)",
+     "en": "Links (optional)",
+     "he": "קישורים (לא חובה)",
+     "type": "text",
+     "required": false,
+     "hint": "مثلًا لينكدإن أو صفحة المختبر."
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "title": {
+    "ar": "التواصل (اختياري)",
+    "en": "Contact (optional)",
+    "he": "פרטי קשר (לא חובה)"
+   },
+   "fields": [
+    {
+     "id": "name",
+     "label": "اسمكم",
+     "en": "Your name",
+     "he": "השם שלכם",
+     "type": "text",
+     "required": false
+    },
+    {
+     "id": "email",
+     "label": "البريد الإلكتروني",
+     "en": "Email",
+     "he": "אימייל",
+     "type": "email",
+     "required": false,
+     "once": true
+    },
+    {
+     "id": "phone",
+     "label": "رقم الهاتف",
+     "en": "Phone number",
+     "he": "מספר טלפון",
+     "type": "tel",
+     "required": false,
+     "once": true
+    },
+    {
+     "id": "privacy",
+     "label": "الخصوصية",
+     "type": "checkbox",
+     "required": true,
+     "hint": "صفحة الخصوصية: https://sanad-community.org/privacy.html",
+     "options": [
+      "قرأت صفحة الخصوصية وأوافق عليها."
+     ]
+    }
+   ]
+  }
+ ]
+}

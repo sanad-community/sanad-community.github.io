@@ -1,0 +1,1118 @@
+{
+  "forms": [
+    {
+      "key": "join",
+      "kicker": {
+        "ar": "انضموا إلينا",
+        "en": "Join us",
+        "he": "הצטרפו אלינו"
+      },
+      "title": {
+        "ar": "انضموا إلى مجتمع سند",
+        "en": "Join the SANAD community",
+        "he": "הצטרפו לקהילת סנד"
+      },
+      "intro": {
+        "ar": "املأوا النموذج وسنضيفكم إلى مجتمع سند على واتساب، حيث نعلن عن الفعاليات ونتشارك الفرص. يجمع المجتمع الطلاب والباحثين العرب في المراحل الأكاديمية المتقدّمة في مجالات العلوم، التكنولوجيا، الهندسة، والرياضيات.",
+        "en": "Fill in the form and we'll add you to the SANAD WhatsApp community, where we announce events and share opportunities. The community brings together Arab students and researchers at advanced academic stages in STEM.",
+        "he": "מלאו את הטופס ונוסיף אתכם לקהילת סנד בוואטסאפ, שבה אנחנו מפרסמים אירועים ומשתפים הזדמנויות. הקהילה מפגישה סטודנטים וחוקרים ערבים בשלבים אקדמיים מתקדמים בתחומי המדעים, הטכנולוגיה, ההנדסה והמתמטיקה."
+      },
+      "done": {
+        "ar": "وصلنا طلبكم. سنضيفكم إلى مجتمع سند على واتساب قريبًا.",
+        "en": "We've received your request and will add you to the SANAD WhatsApp community soon.",
+        "he": "קיבלנו את הבקשה שלכם. נוסיף אתכם לקהילת סנד בוואטסאפ בקרוב."
+      },
+      "groups": [
+        {
+          "ar": "معلومات شخصية وأكاديمية",
+          "en": "About you",
+          "he": "קצת עליכם"
+        },
+        {
+          "en": "Field & involvement",
+          "he": "תחום ומעורבות"
+        }
+      ],
+      "fields": [
+        {
+          "id": "244587568",
+          "en": "Notes",
+          "he": "הערות"
+        },
+        {
+          "id": "294359830",
+          "en": "Year of birth",
+          "he": "שנת לידה"
+        },
+        {
+          "id": "347898762",
+          "en": "Academic institution",
+          "he": "מוסד אקדמי",
+          "options": [
+            {
+              "value": "الجامعة العبرية",
+              "en": "Hebrew University",
+              "he": "האוניברסיטה העברית"
+            },
+            {
+              "value": "جامعة بار ايلان",
+              "en": "Bar-Ilan University",
+              "he": "אוניברסיטת בר־אילן"
+            },
+            {
+              "value": "جامعة بئر السبع",
+              "en": "Ben-Gurion University",
+              "he": "אוניברסיטת בן־גוריון"
+            },
+            {
+              "value": "جامعة حيفا",
+              "en": "University of Haifa",
+              "he": "אוניברסיטת חיפה"
+            },
+            {
+              "value": "جامعة تل أبيب",
+              "en": "Tel Aviv University",
+              "he": "אוניברסיטת תל אביב"
+            },
+            {
+              "value": "معهد وايزمان للعلوم",
+              "en": "Weizmann Institute of Science",
+              "he": "מכון ויצמן למדע"
+            },
+            {
+              "value": "التخنيون",
+              "en": "Technion",
+              "he": "הטכניון"
+            },
+            {
+              "value": "جامعة تل حاي",
+              "en": "Tel-Hai College",
+              "he": "המכללה האקדמית תל־חי"
+            },
+            {
+              "value": "جامعة رايخمان",
+              "en": "Reichman University",
+              "he": "אוניברסיטת רייכמן"
+            },
+            {
+              "value": "الجامعة المفتوحة",
+              "en": "Open University",
+              "he": "האוניברסיטה הפתוחה"
+            },
+            {
+              "value": "خارج البلاد",
+              "en": "Abroad",
+              "he": "בחו״ל"
+            },
+            {
+              "value": "آخر",
+              "en": "Other",
+              "he": "אחר"
+            }
+          ],
+          "wide": true
+        },
+        {
+          "id": "456544019",
+          "en": "Name of the institution",
+          "he": "שם המוסד",
+          "showIf": {
+            "id": "347898762",
+            "value": "آخر"
+          },
+          "wide": true
+        },
+        {
+          "id": "594189477",
+          "en": "Hometown",
+          "he": "יישוב מגורים"
+        },
+        {
+          "id": "1165364159",
+          "en": "Phone number",
+          "he": "מספר טלפון"
+        },
+        {
+          "id": "1224571596",
+          "en": "Would you like to help organize future activities?",
+          "he": "תרצו לעזור בארגון פעילויות בעתיד?",
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            },
+            {
+              "value": "ربما",
+              "en": "Maybe",
+              "he": "אולי"
+            }
+          ]
+        },
+        {
+          "id": "1235856515",
+          "en": "Specialization (e.g. biology)",
+          "he": "התמחות (למשל ביולוגיה)"
+        },
+        {
+          "id": "1324143509",
+          "en": "University email",
+          "he": "מייל אוניברסיטאי"
+        },
+        {
+          "id": "1383925850",
+          "en": "Field",
+          "he": "תחום",
+          "options": [
+            {
+              "value": "الهندسة",
+              "en": "Engineering",
+              "he": "הנדסה"
+            },
+            {
+              "value": "العلوم الدقيقة",
+              "en": "Exact sciences",
+              "he": "מדעים מדויקים"
+            },
+            {
+              "value": "العلوم الطبيعية",
+              "en": "Natural sciences",
+              "he": "מדעי הטבע"
+            },
+            {
+              "value": "الرياضيات وعلوم الحاسوب",
+              "en": "Mathematics & computer science",
+              "he": "מתמטיקה ומדעי המחשב"
+            },
+            {
+              "value": "آخر",
+              "en": "Other",
+              "he": "אחר"
+            }
+          ]
+        },
+        {
+          "id": "1408863201",
+          "en": "Full name (in Arabic)",
+          "he": "שם מלא (בערבית)"
+        },
+        {
+          "id": "1555417262",
+          "en": "Academic level",
+          "he": "שלב אקדמי",
+          "options": [
+            {
+              "value": "بكالوريوس - لقب أول (سنة أخيرة)",
+              "en": "Bachelor's (final year)",
+              "he": "תואר ראשון (שנה אחרונה)"
+            },
+            {
+              "value": "ماجستير - لقب ثاني",
+              "en": "Master's",
+              "he": "תואר שני"
+            },
+            {
+              "value": "دكتوراه  - لقب ثالث",
+              "en": "PhD",
+              "he": "דוקטורט"
+            },
+            {
+              "value": "باحث\\ة ما بعد الدكتوراه - جامعة داخل البلاد",
+              "en": "Postdoc, in Israel",
+              "he": "פוסט־דוקטורט בארץ"
+            },
+            {
+              "value": "باحث\\ة ما بعد الدكتوراه - جامعة خارج البلاد",
+              "en": "Postdoc, abroad",
+              "he": "פוסט־דוקטורט בחו״ל"
+            }
+          ]
+        },
+        {
+          "id": "1639290763",
+          "en": "Academic status",
+          "he": "סטטוס אקדמי",
+          "options": [
+            {
+              "value": "طالب/ة",
+              "en": "Student",
+              "he": "סטודנט/ית"
+            },
+            {
+              "value": "خريج/ة",
+              "en": "Graduate",
+              "he": "בוגר/ת"
+            }
+          ]
+        },
+        {
+          "id": "1797157054",
+          "en": "Personal email",
+          "he": "מייל אישי"
+        }
+      ]
+    },
+    {
+      "key": "mentee",
+      "kicker": {
+        "ar": "سندك — التسجيل",
+        "en": "Sanadak — Registration",
+        "he": "Sanadak — הרשמה"
+      },
+      "title": {
+        "ar": "سجّل/ي في «سندك»",
+        "en": "Register for Sanadak",
+        "he": "הרשמה ל־Sanadak"
+      },
+      "intro": {
+        "ar": "برنامج الإرشاد الأكاديمي الشخصي لطلاب وطالبات الماجستير الجدد (2026–2027) في مجالات العلوم، التكنولوجيا، الهندسة، والرياضيات. سنربطك بمرشد/ة من مرحلة أكاديمية متقدّمة ليكون سندًا لك في بداية مشوارك.",
+        "en": "Personal academic mentoring for new Master's students (2026–2027) in STEM. We'll pair you with a mentor at a more advanced stage to support you at the start of your journey.",
+        "he": "חניכה אקדמית אישית לסטודנטים חדשים בתואר שני (2026–2027) בתחומי המדעים, הטכנולוגיה, ההנדסה והמתמטיקה. נחבר אתכם לחונך/ת בשלב מתקדם יותר שילווה אתכם בתחילת הדרך."
+      },
+      "done": {
+        "ar": "وصل تسجيلك في «سندك». سنتواصل معك قريبًا بخصوص المرشد/ة المناسب/ة لك.",
+        "en": "Your Sanadak registration has arrived. We'll be in touch soon about your mentor.",
+        "he": "קיבלנו את ההרשמה שלכם ל־Sanadak. ניצור קשר בקרוב לגבי החונך/ת שלכם."
+      },
+      "groups": [
+        {
+          "ar": "معلومات عامة",
+          "en": "About you",
+          "he": "קצת עליכם"
+        }
+      ],
+      "fields": [
+        {
+          "id": "426729327",
+          "en": "Study track / academic program",
+          "he": "מסלול לימודים / תוכנית אקדמית"
+        },
+        {
+          "id": "754564011",
+          "en": "Personal email",
+          "he": "מייל אישי"
+        },
+        {
+          "id": "1095345918",
+          "en": "Research supervisor's name",
+          "he": "שם המנחה"
+        },
+        {
+          "id": "1282659366",
+          "en": "What is your research topic or question?",
+          "he": "מה נושא המחקר או שאלת המחקר שלכם?"
+        },
+        {
+          "id": "1406780858",
+          "en": "Are there topics you'd like guidance or support on?",
+          "he": "יש נושאים שבהם תרצו הכוונה או תמיכה?"
+        },
+        {
+          "id": "1536111105",
+          "en": "Academic institution",
+          "he": "מוסד אקדמי",
+          "options": [
+            {
+              "value": "الجامعة العبرية",
+              "en": "Hebrew University",
+              "he": "האוניברסיטה העברית"
+            },
+            {
+              "value": "جامعة تل ابيب",
+              "en": "Tel Aviv University",
+              "he": "אוניברסיטת תל אביב",
+              "ar": "جامعة تل أبيب"
+            },
+            {
+              "value": "معهد التخنيون",
+              "en": "Technion",
+              "he": "הטכניון"
+            },
+            {
+              "value": "معهد وايزمان",
+              "en": "Weizmann Institute",
+              "he": "מכון ויצמן"
+            },
+            {
+              "value": "جامعة بار ايلان",
+              "en": "Bar-Ilan University",
+              "he": "אוניברסיטת בר־אילן"
+            },
+            {
+              "value": "جامعة حيفا",
+              "en": "University of Haifa",
+              "he": "אוניברסיטת חיפה"
+            },
+            {
+              "value": "جامعة بئر السبع",
+              "en": "Ben-Gurion University",
+              "he": "אוניברסיטת בן־גוריון"
+            },
+            {
+              "value": "جامعة تل حاي",
+              "en": "Tel-Hai College",
+              "he": "המכללה האקדמית תל־חי"
+            },
+            {
+              "value": "جامعة رايخمان",
+              "en": "Reichman University",
+              "he": "אוניברסיטת רייכמן"
+            },
+            {
+              "value": "الجامعة المفتوحة",
+              "en": "Open University",
+              "he": "האוניברסיטה הפתוחה"
+            }
+          ]
+        },
+        {
+          "id": "1767683584",
+          "en": "Did you start your Master's this academic year (2026–2027)?",
+          "he": "התחלתם תואר שני בשנה האקדמית הזו (2026–2027)?",
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            }
+          ]
+        },
+        {
+          "id": "1895330896",
+          "en": "Field of study",
+          "he": "תחום לימודים"
+        },
+        {
+          "id": "2023356928",
+          "en": "Anything else you'd like to share with us?",
+          "he": "יש עוד משהו שתרצו לשתף אותנו בו?"
+        },
+        {
+          "id": "2084427860",
+          "en": "Phone number",
+          "he": "מספר טלפון"
+        },
+        {
+          "id": "2102994615",
+          "en": "Full name",
+          "he": "שם מלא"
+        }
+      ]
+    },
+    {
+      "key": "mentor",
+      "kicker": {
+        "ar": "سندك — المرشدون",
+        "en": "Sanadak — Mentors",
+        "he": "Sanadak — חונכים"
+      },
+      "title": {
+        "ar": "كونوا سندًا للآخرين",
+        "en": "Be a sanad for others",
+        "he": "היו משענת לאחרים"
+      },
+      "intro": {
+        "ar": "نبحث عن مرشدين ومرشدات من طلاب الماجستير (السنة الثانية فما فوق)، طلاب الدكتوراه، وباحثي ما بعد الدكتوراه، لمرافقة طلاب الماجستير الجدد ومساندتهم في بداية مسيرتهم الأكاديمية.",
+        "en": "We're looking for mentors: Master's students (second year and beyond), PhD students and postdocs, to support new Master's students at the start of their academic journey.",
+        "he": "אנחנו מחפשים חונכות וחונכים: סטודנטים לתואר שני (משנה שנייה ומעלה), דוקטורנטים ופוסט־דוקטורנטים, שילוו סטודנטים חדשים בתואר שני בתחילת הדרך האקדמית שלהם."
+      },
+      "done": {
+        "ar": "شكرًا على استعدادك لتكون/ي سندًا! سنتواصل معك قريبًا.",
+        "en": "Thank you for volunteering to be a sanad! We'll be in touch soon.",
+        "he": "תודה שהתנדבתם להיות משענת! ניצור קשר בקרוב."
+      },
+      "groups": [
+        {
+          "ar": "معلومات عامة",
+          "en": "About you",
+          "he": "קצת עליכם"
+        },
+        {
+          "en": "Why mentoring?",
+          "he": "למה חניכה?"
+        },
+        {
+          "en": "Commitment",
+          "he": "מחויבות"
+        }
+      ],
+      "fields": [
+        {
+          "id": "84090201",
+          "en": "Field of study",
+          "he": "תחום לימודים"
+        },
+        {
+          "id": "145977924",
+          "en": "Academic level",
+          "he": "שלב אקדמי",
+          "options": [
+            {
+              "value": "طالب\\ة ماجستير (في السنة الثانية على الأقل)",
+              "en": "Master's student (2nd year or later)",
+              "he": "סטודנט/ית לתואר שני (שנה שנייה ומעלה)"
+            },
+            {
+              "value": "طالب\\ة دوكتوراه",
+              "en": "PhD student",
+              "he": "דוקטורנט/ית",
+              "ar": "طالب/ة دكتوراه"
+            },
+            {
+              "value": "باحث\\ة ما بعد الدكتوراه",
+              "en": "Postdoc",
+              "he": "פוסט־דוקטורנט/ית"
+            }
+          ]
+        },
+        {
+          "id": "218489903",
+          "en": "Personal email",
+          "he": "מייל אישי"
+        },
+        {
+          "id": "268548096",
+          "en": "How often can you meet?",
+          "he": "באיזו תדירות תוכלו להיפגש?",
+          "options": [
+            {
+              "value": "لقاء واحد شهريًا",
+              "en": "Once a month",
+              "he": "פעם בחודש"
+            },
+            {
+              "value": "لقاءان شهريًا",
+              "en": "Twice a month",
+              "he": "פעמיים בחודש"
+            },
+            {
+              "value": "أكثر من لقاءين شهريًا",
+              "en": "More than twice a month",
+              "he": "יותר מפעמיים בחודש"
+            },
+            {
+              "value": "حسب الحاجة وبالتنسيق مع الطالب/ة",
+              "en": "As needed, coordinated with the mentee",
+              "he": "לפי הצורך, בתיאום עם החניך/ה"
+            }
+          ]
+        },
+        {
+          "id": "397420620",
+          "en": "Would you join general events for mentors and mentees?",
+          "he": "תרצו להשתתף באירועים משותפים לחונכים ולחניכים?",
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            }
+          ]
+        },
+        {
+          "id": "420274197",
+          "en": "Would you prefer a mentee from your own institution?",
+          "he": "תעדיפו חניך/ה מהמוסד שלכם?",
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            },
+            {
+              "value": "ليس بالضرورة",
+              "en": "Not necessarily",
+              "he": "לא בהכרח"
+            }
+          ]
+        },
+        {
+          "id": "807401781",
+          "en": "Which meeting format suits you?",
+          "he": "איזה פורמט מפגש מתאים לכם?",
+          "options": [
+            {
+              "value": "لقاءات وجاهية",
+              "en": "In person",
+              "he": "פנים אל פנים"
+            },
+            {
+              "value": "لقاءات عبر الإنترنت",
+              "en": "Online",
+              "he": "אונליין"
+            }
+          ]
+        },
+        {
+          "id": "936779992",
+          "en": "Year in your degree",
+          "he": "שנה בתואר"
+        },
+        {
+          "id": "1046673618",
+          "en": "Academic institution",
+          "he": "מוסד אקדמי",
+          "options": [
+            {
+              "value": "الجامعة العبرية",
+              "en": "Hebrew University",
+              "he": "האוניברסיטה העברית"
+            },
+            {
+              "value": "جامعة تل ابيب",
+              "en": "Tel Aviv University",
+              "he": "אוניברסיטת תל אביב",
+              "ar": "جامعة تل أبيب"
+            },
+            {
+              "value": "معهد التخنيون",
+              "en": "Technion",
+              "he": "הטכניון"
+            },
+            {
+              "value": "معهد وايزمان",
+              "en": "Weizmann Institute",
+              "he": "מכון ויצמן"
+            },
+            {
+              "value": "جامعة بار ايلان",
+              "en": "Bar-Ilan University",
+              "he": "אוניברסיטת בר־אילן"
+            },
+            {
+              "value": "جامعة حيفا",
+              "en": "University of Haifa",
+              "he": "אוניברסיטת חיפה"
+            },
+            {
+              "value": "جامعة بئر السبع",
+              "en": "Ben-Gurion University",
+              "he": "אוניברסיטת בן־גוריון"
+            },
+            {
+              "value": "جامعة تل حاي",
+              "en": "Tel-Hai College",
+              "he": "המכללה האקדמית תל־חי"
+            },
+            {
+              "value": "جامعة رايخمان",
+              "en": "Reichman University",
+              "he": "אוניברסיטת רייכמן"
+            },
+            {
+              "value": "الجامعة المفتوحة",
+              "en": "Open University",
+              "he": "האוניברסיטה הפתוחה"
+            }
+          ]
+        },
+        {
+          "id": "1494169841",
+          "en": "Full name",
+          "he": "שם מלא"
+        },
+        {
+          "id": "1525133614",
+          "en": "Phone number",
+          "he": "מספר טלפון"
+        },
+        {
+          "id": "1582318205",
+          "en": "Would you prefer a mentee from a field close to yours?",
+          "he": "תעדיפו חניך/ה מתחום קרוב לשלכם?",
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            },
+            {
+              "value": "ليس بالضرورة",
+              "en": "Not necessarily",
+              "he": "לא בהכרח"
+            }
+          ]
+        },
+        {
+          "id": "1823743229",
+          "en": "How long can you commit to volunteering?",
+          "he": "לכמה זמן תוכלו להתחייב להתנדבות?",
+          "options": [
+            {
+              "value": "فصل دراسي واحد",
+              "en": "One semester",
+              "he": "סמסטר אחד"
+            },
+            {
+              "value": "فصلان دراسيان",
+              "en": "Two semesters",
+              "he": "שני סמסטרים"
+            },
+            {
+              "value": "غير متأكد/ة حاليًا",
+              "en": "Not sure yet",
+              "he": "עוד לא בטוח/ה"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "meetup",
+      "kicker": {
+        "ar": "اللقاءات المحلية",
+        "en": "Local meetups",
+        "he": "מפגשים מקומיים"
+      },
+      "title": {
+        "ar": "التسجيل للقاء سند المحلي",
+        "en": "Register for a SANAD local meetup",
+        "he": "הרשמה למפגש סנד מקומי"
+      },
+      "intro": {
+        "ar": "لقاء غير رسمي للتعارف وتبادل الخبرات بين الباحثات والباحثين العرب في الجامعة. سجّلوا لنحجز لكم مكانًا ونرتّب الطعام.",
+        "en": "An informal get-together for Arab researchers on campus to meet and share experiences. Register so we can save you a seat and arrange the food.",
+        "he": "מפגש לא רשמי של חוקרות וחוקרים ערבים בקמפוס, להיכרות ולשיתוף ניסיון. הירשמו כדי שנשמור לכם מקום ונדאג לאוכל."
+      },
+      "done": {
+        "ar": "ستصلكم رسالة تأكيد ودعوة تقويم بالبريد الإلكتروني. نلقاكم 🌿",
+        "en": "A confirmation and a calendar invite are on their way to your email. See you soon 🌿",
+        "he": "אישור והזמנה ליומן בדרך למייל שלכם. להתראות בקרוב 🌿"
+      },
+      "groups": [
+        {
+          "ar": "تفاصيلكم",
+          "en": "Your details",
+          "he": "הפרטים שלכם"
+        }
+      ],
+      "fields": []
+    },
+    {
+      "key": "volunteer",
+      "kicker": {
+        "ar": "تطوّعوا معنا",
+        "en": "Volunteer with us",
+        "he": "התנדבו איתנו"
+      },
+      "title": {
+        "ar": "كونوا جزءًا من بناء سند",
+        "en": "Help build SANAD",
+        "he": "היו חלק מבניית סנד"
+      },
+      "intro": {
+        "ar": "سند مجتمع تطوّعي يقوده طلاب وطالبات. عبّئوا الاستمارة واختاروا الفريق الذي يناسبكم، وسنتواصل معكم.",
+        "en": "SANAD is a volunteer community run by students. Fill in the form and choose the team that suits you, and we'll get in touch.",
+        "he": "סנד היא קהילה התנדבותית שמובלת על ידי סטודנטיות וסטודנטים. מלאו את הטופס ובחרו את הצוות שמתאים לכם, וניצור איתכם קשר."
+      },
+      "doneTitle": {
+        "ar": "شكرًا لكم! 🌿",
+        "en": "Thank you! 🌿",
+        "he": "תודה! 🌿"
+      },
+      "done": {
+        "ar": "وصلنا طلبكم، شكرًا! سيتواصل معكم أحد أعضاء فريق سند قريبًا عبر واتساب أو البريد الإلكتروني، لتنسيق انضمامكم إلى أحد الفرق",
+        "en": "We've got your form, thank you! Someone from the SANAD team will contact you soon on WhatsApp or by email to arrange your joining one of the teams",
+        "he": "הטופס התקבל, תודה! מישהו מצוות סנד ייצור איתכם קשר בקרוב בוואטסאפ או במייל, כדי לתאם את הצטרפותכם לאחד הצוותים"
+      },
+      "groups": [
+        {
+          "ar": "تفاصيلكم",
+          "en": "Your details",
+          "he": "הפרטים שלכם"
+        },
+        {
+          "ar": "نوع المساهمة",
+          "en": "How you'd like to help",
+          "he": "איך תרצו לתרום"
+        }
+      ],
+      "fields": [
+        {
+          "id": "1408863201",
+          "en": "Full name",
+          "he": "שם מלא"
+        },
+        {
+          "id": "1797157054",
+          "en": "Personal email",
+          "he": "כתובת מייל אישית",
+          "once": true
+        },
+        {
+          "id": "1165364159",
+          "en": "Phone number",
+          "he": "מספר טלפון",
+          "once": true
+        },
+        {
+          "id": "347898762",
+          "en": "Academic institution",
+          "he": "מוסד אקדמי",
+          "options": [
+            {
+              "value": "الجامعة العبرية",
+              "en": "Hebrew University",
+              "he": "האוניברסיטה העברית"
+            },
+            {
+              "value": "جامعة بار إيلان",
+              "en": "Bar-Ilan University",
+              "he": "אוניברסיטת בר־אילן"
+            },
+            {
+              "value": "جامعة بن غوريون",
+              "en": "Ben-Gurion University",
+              "he": "אוניברסיטת בן־גוריון"
+            },
+            {
+              "value": "جامعة تل أبيب",
+              "en": "Tel Aviv University",
+              "he": "אוניברסיטת תל אביב"
+            },
+            {
+              "value": "معهد التخنيون",
+              "en": "Technion",
+              "he": "הטכניון"
+            },
+            {
+              "value": "معهد وايزمان للعلوم",
+              "en": "Weizmann Institute of Science",
+              "he": "מכון ויצמן למדע"
+            },
+            {
+              "value": "جامعة حيفا",
+              "en": "University of Haifa",
+              "he": "אוניברסיטת חיפה"
+            },
+            {
+              "value": "جامعة تل حاي",
+              "en": "Tel-Hai College",
+              "he": "המכללה האקדמית תל־חי"
+            },
+            {
+              "value": "الجامعة المفتوحة",
+              "en": "Open University",
+              "he": "האוניברסיטה הפתוחה"
+            },
+            {
+              "value": "جامعة خارج البلاد",
+              "en": "A university abroad",
+              "he": "אוניברסיטה בחו״ל"
+            },
+            {
+              "value": "أخرى",
+              "en": "Other",
+              "he": "אחר"
+            }
+          ]
+        },
+        {
+          "id": "1555417262",
+          "en": "Academic level",
+          "he": "רמה אקדמית",
+          "options": [
+            {
+              "value": "طالب/ة بكالوريوس - لقب أول",
+              "en": "Bachelor's student",
+              "he": "סטודנט/ית לתואר ראשון"
+            },
+            {
+              "value": "طالب/ة ماجستير - لقب ثاني",
+              "en": "Master's student",
+              "he": "סטודנט/ית לתואר שני"
+            },
+            {
+              "value": "طالب/ة دكتوراه - لقب ثالث",
+              "en": "PhD student",
+              "he": "דוקטורנט/ית"
+            },
+            {
+              "value": "باحث/ة ما بعد الدكتوراه (بوست دوك)",
+              "en": "Postdoctoral researcher",
+              "he": "פוסט־דוקטורנט/ית"
+            },
+            {
+              "value": "خرّيج/ة، أعمل خارج الأكاديميا",
+              "en": "Graduate, working outside academia",
+              "he": "בוגר/ת, עובד/ת מחוץ לאקדמיה"
+            }
+          ]
+        },
+        {
+          "id": "844984856",
+          "ar": "السنة الدراسية في اللقب",
+          "en": "Year in your degree",
+          "he": "שנה בתואר",
+          "type": "select",
+          "options": [
+            {
+              "value": "1",
+              "en": "1",
+              "he": "1"
+            },
+            {
+              "value": "2",
+              "en": "2",
+              "he": "2"
+            },
+            {
+              "value": "3",
+              "en": "3",
+              "he": "3"
+            },
+            {
+              "value": "4",
+              "en": "4",
+              "he": "4"
+            },
+            {
+              "value": "5",
+              "en": "5",
+              "he": "5"
+            },
+            {
+              "value": "6 أو أكثر",
+              "en": "6 or more",
+              "he": "6 ומעלה"
+            }
+          ]
+        },
+        {
+          "id": "1235856515",
+          "en": "Field of study",
+          "he": "תחום התמחות"
+        },
+        {
+          "id": "1224571596",
+          "ar": "ما المجالات التي قد ترغبون بالمساهمة فيها؟ (يمكن اختيار أكثر من خيار)",
+          "en": "Which areas might you like to contribute to? (you can choose more than one)",
+          "he": "באילו תחומים הייתם רוצים אולי לתרום? (אפשר לבחור יותר מאפשרות אחת)",
+          "options": [
+            {
+              "value": "فريق اللقاءات الشهرية: تنظيم اللقاءات الشهرية في جامعتي",
+              "ar": "فريق المجتمعات المحلية: تنظيم اللقاءات الشهرية في جامعتي",
+              "en": "Local communities team: organising the monthly meetups at my university",
+              "he": "צוות הקהילות המקומיות: ארגון המפגשים החודשיים באוניברסיטה שלי"
+            },
+            {
+              "value": "فريق السوشال ميديا: التصوير، إعداد الفيديوهات، تصميم البوسترات، والنشر على صفحات سند",
+              "ar": "فريق التواصل الاجتماعي: التصوير، إعداد الفيديوهات، تصميم البوسترات، والنشر على صفحات سند",
+              "en": "Social media team: photography, videos, poster design and posting on SANAD's pages",
+              "he": "צוות הרשתות החברתיות: צילום, הכנת סרטונים, עיצוב פוסטרים ופרסום בעמודים של סנד"
+            },
+            {
+              "value": "فريق المينتورينج (الإرشاد): برامج إرشاد بمستويات مختلفة، ونشاطات وأيام مفتوحة لطلاب اللقب الأول",
+              "ar": "فريق الإرشاد والتوجيه الأكاديمي والمهني: تنظيم برامج إرشاد بمستويات مختلفة، ونشاطات وأيام مفتوحة لطلاب اللقب الأول",
+              "en": "Academic and career guidance team: organising mentoring programmes at different levels, and activities and open days for Bachelor's students",
+              "he": "צוות הליווי וההכוונה האקדמית והמקצועית: ארגון תוכניות ליווי ברמות שונות, ופעילויות וימים פתוחים לסטודנטים לתואר ראשון"
+            },
+            {
+              "value": "فريق الميت أبز (Meetups): تنظيم لقاءات قُطرية للتعارف، التشبيك، وبناء علاقات أكاديمية واجتماعية",
+              "ar": "فريق ملتقيات سند (Meetups): تنظيم لقاءات قُطرية للتعارف، التشبيك، وبناء علاقات أكاديمية واجتماعية",
+              "en": "SANAD Gatherings team (Meetups): organising nationwide gatherings to meet, network and build academic and social ties",
+              "he": "צוות מפגשי סנד (Meetups): ארגון מפגשים ארציים להיכרות, נטוורקינג ובניית קשרים אקדמיים וחברתיים"
+            },
+            {
+              "value": "مجتمع باحثي ما بعد الدكتوراه خارج البلاد: بناء المجتمع وتطويره، وتنظيم لقاءاته ونشاطاته",
+              "ar": "مجتمع باحثي ما بعد الدكتوراه العرب: بناء المجتمع وتطويره، وتنظيم لقاءاته ونشاطاته",
+              "en": "Arab Postdocs Community: building and developing it, and organising its meetings and activities",
+              "he": "קהילת הפוסט־דוקטורנטים הערבים: בנייתה ופיתוחה, וארגון המפגשים והפעילויות שלה"
+            },
+            {
+              "value": "موقع سند: صيانة الموقع وتطويره وإضافة إمكانيات جديدة (بحاجة لخلفية برمجية)",
+              "en": "SANAD's website: maintaining and developing the site and adding new features (needs a programming background)",
+              "he": "האתר של סנד: תחזוקה ופיתוח של האתר והוספת אפשרויות חדשות (נדרש רקע בתכנות)"
+            },
+            {
+              "value": "فرص ومنح: متابعة المنح والفرص الأكاديمية والمهنية، وترتيبها ونشرها لأعضاء سند",
+              "en": "Opportunities and grants: following academic and career grants and opportunities, and organising and sharing them with SANAD's members",
+              "he": "הזדמנויות ומענקים: מעקב אחרי מענקים והזדמנויות אקדמיות ומקצועיות, וסידורם ושיתופם עם חברי סנד"
+            },
+            {
+              "value": "منسّق/ة شؤون المتطوّعين: متابعة انضمام المتطوّعين الجدد واندماجهم في الفرق، والتواصل المستمر معهم، والعمل على تطوير تجربتهم التطوّعية وتعزيز انتمائهم لسند",
+              "ar": "منسّق/ة شؤون المتطوّعين: متابعة انضمام المتطوّعين الجدد واندماجهم في الفرق، والتواصل المستمر معهم، والعمل على تطوير تجربتهم التطوّعية في سند",
+              "en": "Volunteer coordinator: following up on new volunteers joining and settling into the teams, keeping in touch with them, and improving their volunteering experience at SANAD",
+              "he": "רכז/ת מתנדבים: ליווי ההצטרפות של מתנדבים חדשים והשתלבותם בצוותים, קשר שוטף איתם, ופיתוח חוויית ההתנדבות שלהם בסנד"
+            }
+          ],
+          "hint": {
+            "ar": "اختاروا كل مجال قد يناسبكم، حتى إن لم تكونوا متأكدين. لاحقًا سنتواصل معكم ونختار معًا الفريق الأنسب، بناءً على اختياراتكم واحتياجات الفرق.",
+            "en": "Choose every area that might suit you, even if you're not sure. Later we'll get in touch and choose the best team together, based on your choices and the teams' needs.",
+            "he": "בחרו כל תחום שעשוי להתאים לכם, גם אם אתם לא בטוחים. בהמשך ניצור קשר ונבחר יחד את הצוות המתאים ביותר, לפי הבחירות שלכם וצורכי הצוותים."
+          },
+          "wide": true
+        },
+        {
+          "id": "1100489659",
+          "ar": "لماذا أنت معنيّ/ة بأن تكون/ي جزءًا من بناء هذا المجتمع؟ (جملة أو جملتان)",
+          "en": "Why do you want to be part of building this community? (a sentence or two)",
+          "he": "למה חשוב לך להיות חלק מבניית הקהילה הזו? (משפט או שניים)"
+        },
+        {
+          "id": "1748432561",
+          "en": "Relevant experience or skills (design, photography, video editing, programming, event planning…)",
+          "he": "ניסיון או כישורים רלוונטיים (עיצוב, צילום, עריכת וידאו, תכנות, הפקת אירועים…)",
+          "hint": {
+            "ar": "إذا في رابط لأعمال سابقة، أضيفوه هنا.",
+            "en": "If you have a link to previous work, add it here.",
+            "he": "אם יש קישור לעבודות קודמות, הוסיפו אותו כאן."
+          }
+        },
+        {
+          "id": "1728577619",
+          "en": "On average, how much time could you give each week? (there's no right or wrong answer)",
+          "he": "בממוצע, כמה זמן תוכלו להקדיש להתנדבות בשבוע? (אין תשובה נכונה או לא נכונה)",
+          "options": [
+            {
+              "value": "ساعة",
+              "en": "One hour",
+              "he": "שעה"
+            },
+            {
+              "value": "ساعتين",
+              "en": "Two hours",
+              "he": "שעתיים"
+            },
+            {
+              "value": "3 ساعات",
+              "en": "3 hours",
+              "he": "3 שעות"
+            },
+            {
+              "value": "4 ساعات وأكثر",
+              "en": "4 hours or more",
+              "he": "4 שעות ויותר"
+            }
+          ]
+        },
+        {
+          "id": "1964828507",
+          "en": "Would you like to lead a team?",
+          "he": "תרצו להוביל צוות?",
+          "options": [
+            {
+              "value": "نعم",
+              "en": "Yes",
+              "he": "כן"
+            },
+            {
+              "value": "ممكن، حسب الحاجة",
+              "en": "Maybe, if needed",
+              "he": "אולי, לפי הצורך"
+            },
+            {
+              "value": "لا",
+              "en": "No",
+              "he": "לא"
+            }
+          ]
+        },
+        {
+          "id": "244587568",
+          "en": "Notes",
+          "he": "הערות",
+          "type": "textarea",
+          "wide": true
+        }
+      ],
+      "groupTexts": [
+        null,
+        {
+          "ar": ""
+        }
+      ]
+    },
+    {
+      "key": "speakers",
+      "kicker": {
+        "ar": "اللقاءات الشهرية",
+        "en": "Monthly meetups",
+        "he": "המפגשים החודשיים"
+      },
+      "title": {
+        "ar": "ترشيح متحدثين للقاءات سند الشهرية",
+        "en": "Nominate a speaker for SANAD's monthly meetups",
+        "he": "הצעת דוברים למפגשים החודשיים של סנד"
+      },
+      "intro": {
+        "ar": "نبحث دائمًا عن أشخاص يُغنون لقاءاتنا الشهرية: باحثات وباحثون يشاركون أبحاثهم، أو أشخاص يقدّمون ورشات وتجارب مفيدة لطلاب الألقاب المتقدمة. يمكنكم ترشيح أنفسكم أو ترشيح شخص تعرفونه.",
+        "en": "We're always looking for people to enrich our monthly meetups: researchers sharing their work, or people offering workshops and experience useful to graduate students. You can nominate yourself or someone you know.",
+        "he": "אנחנו תמיד מחפשים אנשים שיעשירו את המפגשים החודשיים שלנו: חוקרות וחוקרים שישתפו את המחקר שלהם, או אנשים שיעבירו סדנאות ויחלקו ניסיון מועיל לסטודנטים לתארים מתקדמים. אפשר להציע את עצמכם או מישהו שאתם מכירים."
+      },
+      "groups": [
+        null,
+        {
+          "ar": "ترشيح ذاتي – شاركنا بحثك!",
+          "en": "Nominate yourself – share your research!",
+          "he": "הצעה עצמית – שתפו את המחקר שלכם!"
+        },
+        {
+          "ar": "ترشيح شخص آخر",
+          "en": "Nominate someone else",
+          "he": "הצעת מישהו אחר"
+        }
+      ],
+      "doneTitle": {
+        "ar": "شكرًا لكم! 🌿",
+        "en": "Thank you! 🌿",
+        "he": "תודה! 🌿"
+      },
+      "done": {
+        "ar": "وصلنا ترشيحكم، شكرًا! سيتواصل معكم أحد أعضاء فريق سند لتنسيق التفاصيل.",
+        "en": "We got your nomination, thank you! Someone from the SANAD team will be in touch to arrange the details.",
+        "he": "קיבלנו את ההצעה שלכם, תודה! מישהו מצוות סנד ייצור קשר כדי לתאם את הפרטים."
+      },
+      "fields": [
+        {
+          "id": "2032892023",
+          "once": true
+        },
+        {
+          "id": "1618516520",
+          "once": true
+        },
+        {
+          "id": "527324711",
+          "type": "select"
+        },
+        {
+          "id": "1228155741",
+          "type": "select"
+        },
+        {
+          "id": "1592554144",
+          "type": "select"
+        },
+        {
+          "id": "1833156046",
+          "once": true
+        },
+        {
+          "id": "326784159",
+          "type": "textarea"
+        }
+      ]
+    }
+  ]
+}
